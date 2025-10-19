@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto TFM - Carrito Inteligente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <header class="sticky top-0 z-50 bg-white shadow-md border-b">
+        <div class="container mx-auto px-4 py-2 flex items-center justify-between">
+            
+            <a href="/" class="text-2xl font-bold text-green-600">
+                Proyecto TFM
+            </a>
+
+            <div class="flex items-center space-x-4">
+                
+                <form action="{{ url_for('search') }}" method="GET" class="relative w-96">
+                    <input type="text" name="query" placeholder="Buscar productos..." class="w-full p-2 pl-10 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" required>
+                    <button type="submit" class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 p-0 m-0 border-none bg-transparent">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </button>
+                </form>
+
+                <nav class="flex space-x-2 border-l pl-4">
+
+                    {% set is_categorias_active = request.endpoint in ['categorias', 'categorias_root'] %}
+                    {% set is_listas_active = request.endpoint == 'listas' %}
+                    
+                    <a href="{{ url_for('categorias', main_cat_name=default_category) }}" 
+                    class="py-2 px-3 text-sm transition duration-150 border-b-2 
+                    {% if is_categorias_active %}
+                        font-semibold text-green-600 border-green-600
+                    {% else %}
+                        font-medium text-gray-500 hover:text-green-600 border-transparent hover:border-green-600
+                    {% endif %}">
+                        Categorías
+                    </a>
+                    
+                    <a href="{{ url_for('listas') }}" 
+                    class="py-2 px-3 text-sm transition duration-150 border-b-2 
+                    {% if is_listas_active %}
+                        font-semibold text-green-600 border-green-600
+                    {% else %}
+                        font-medium text-gray-500 hover:text-green-600 border-transparent hover:border-green-600
+                    {% endif %}">
+                        Listas
+                    </a>
+                </nav>
+                            </div>
+
+            <div class="flex items-center space-x-3 relative" id="cart-container">
+
+                {% if session.user_id %}
+                <div class="relative group">
+                    <button class="flex items-center space-x-2 p-2 rounded-full bg-gray-100 hover:bg-gray-200 transition duration-150">
+                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14c-2.3 0-4 1.7-4 4v2h8v-2c0-2.3-1.7-4-4-4z"></path></svg>
+                        <span class="text-sm font-bold text-gray-800 hidden sm:block">{{ session.user_id }}</span>
+                    </button>
+                    
+                    <div class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-xl opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300 z-50 border border-gray-100">
+                        <div class="py-2">
+                            <div class="px-4 py-2 text-sm text-gray-900 border-b border-gray-100">
+                                Conectado como:
+                                <div class="font-bold text-green-600">{{ session.username or session.user_id }}</div>
+                            </div>
+                            <a href="{{ url_for('logout') }}" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50 hover:text-red-700">
+                                Cerrar Sesión
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <a href="{{ url_for('login') }}" class="py-2 px-3 text-sm font-medium text-gray-500 hover:text-green-600">Iniciar Sesión</a>
+                {% endif %}
+
+                <span class="text-lg font-semibold text-gray-700 hidden sm:block">Total: €<span id="cart-total">0.00</span></span>
+                <button class="p-2 rounded-full bg-green-500 hover:bg-green-600 text-white relative" id="cart-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 -translate-y-1/2 bg-red-600 rounded-full" id="cart-count">0</span>
+                </button>
+                
+                <div id="cart-dropdown" class="absolute right-0 mt-5 top-full w-80 bg-white rounded-lg shadow-xl border border-gray-200 p-4 z-50 transition duration-300 transform opacity-0 scale-95 pointer-events-none origin-top-right">
+                    <h3 class="text-lg font-bold text-gray-800 border-b pb-2 mb-3">Mi Carrito</h3>
+                    
+                    <div id="cart-list-items" class="max-h-60 overflow-y-auto space-y-3">
+                        <p class="text-gray-500 text-sm" id="cart-empty-message">Tu carrito está vacío. ¡Empieza a añadir productos!</p>
+                    </div>
+
+                    <div class="pt-3 mt-3 border-t">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-lg font-semibold text-gray-800">Total:</span>
+                            <span class="text-xl font-bold text-green-700">€<span id="dropdown-cart-total">0.00</span></span>
+                        </div>
+                        
+                        <button onclick="handleCheckout(event)" id="checkout-button" 
+                                class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 rounded-lg transition duration-150 disabled:bg-gray-400" disabled>
+                            Finalizar Compra y Pagar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+    </header>
+
+    <main class="container mx-auto px-4 mt-4">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <script>
+        const cartContainer = document.getElementById('cart-container');
+        const cartButton = document.getElementById('cart-button');
+        const cartDropdown = document.getElementById('cart-dropdown');
+        const cartListContainer = document.getElementById('cart-list-items');
+        const totalElement = document.getElementById('cart-total'); 
+        const countElement = document.getElementById('cart-count');
+        const dropdownTotalElement = document.getElementById('dropdown-cart-total'); 
+        const emptyMessage = document.getElementById('cart-empty-message');
+
+        // Función para actualizar el contador y el total en la cabecera y el dropdown
+        function updateGlobalCartInfo(newTotal, newCount) {
+            totalElement.textContent = newTotal.toFixed(2);
+            dropdownTotalElement.textContent = newTotal.toFixed(2);
+            countElement.textContent = newCount;
+
+            // 🌟 NUEVA LÓGICA: HABILITAR/DESHABILITAR BOTÓN DE PAGO 🌟
+            const checkoutButton = document.getElementById('checkout-button');
+            if (checkoutButton) {
+                // Habilita el botón solo si hay productos en el carrito (newCount > 0)
+                const isEmpty = (newCount === 0);
+                checkoutButton.disabled = isEmpty;
+                checkoutButton.textContent = isEmpty ? 'Carrito Vacío' : 'Finalizar Compra y Pagar';
+            }
+        }
+
+        // ====================================================================
+        // 🌟 FUNCIÓN PARA SIMULAR EL CHECKOUT Y REGISTRAR LA COMPRA 🌟
+        // ====================================================================
+        async function handleCheckout(event) {
+            event.preventDefault(); 
+            const checkoutButton = document.getElementById('checkout-button');
+            
+            // 1. Deshabilitar y cambiar texto para dar feedback visual
+            checkoutButton.disabled = true;
+            checkoutButton.textContent = 'Procesando...';
+
+            try {
+                const response = await fetch('/api/checkout', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // 2. Redirigir a la página de éxito
+                    hideDropdown(); 
+                    window.location.href = data.redirect_url; 
+                } else {
+                    alert('Error al procesar el pago: ' + data.message);
+                    // 3. Revertir el estado del botón en caso de error
+                    checkoutButton.disabled = false;
+                    checkoutButton.textContent = 'Finalizar Compra y Pagar';
+                }
+
+            } catch (error) {
+                console.error('Fallo en la llamada a la API de Checkout:', error);
+                alert('Ocurrió un error de red al intentar pagar.');
+                // 3. Revertir el estado del botón en caso de error
+                checkoutButton.disabled = false;
+                checkoutButton.textContent = 'Finalizar Compra y Pagar';
+            }
+        }
+
+        // ====================================================================
+        // FUNCIÓN PARA CREAR EL ITEM HTML DEL CARRITO
+        // ====================================================================
+        function createCartItemHTML(item) {
+            // item.id es el float, pero cart_key es el string (que es lo que usamos en Flask)
+            const cartKey = item.id.toString(); 
+            const itemTotal = (item.price * item.quantity).toFixed(2);
+
+            return `
+                <div class="flex items-center justify-between text-sm border-b pb-2 last:border-b-0">
+                    <div class="flex-grow truncate mr-2">
+                        <p class="font-medium text-gray-800 truncate">${item.name}</p>
+                        <p class="text-xs text-gray-500">${item.price.toFixed(2)} €/u</p>
+                    </div>
+                    
+                    <div class="flex items-center space-x-2 flex-shrink-0">
+                        
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-700 w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold transition duration-150"
+                                data-cart-key="${cartKey}" data-action="decrease" onclick="handleCartUpdate(event)">
+                            -
+                        </button>
+                        
+                        <span class="font-bold text-gray-800 w-4 text-center">${item.quantity}</span>
+                        
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-700 w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold transition duration-150"
+                                data-cart-key="${cartKey}" data-action="increase" onclick="handleCartUpdate(event)">
+                            +
+                        </button>
+                        
+                        <span class="text-sm font-bold text-green-700 w-12 text-right">${itemTotal} €</span>
+
+                        <button class="text-red-500 hover:text-red-700 ml-2" 
+                                data-cart-key="${cartKey}" data-action="remove_full" onclick="handleCartUpdate(event)">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ====================================================================
+        // FUNCIÓN PRINCIPAL PARA RENDERIZAR LA LISTA DEL CARRITO
+        // ====================================================================
+        function renderCartList(cartItems) {
+            cartListContainer.innerHTML = ''; // Limpiar lista
+            
+            let total = 0;
+            let count = 0;
+
+            if (cartItems.length === 0) {
+                emptyMessage.classList.remove('hidden');
+            } else {
+                emptyMessage.classList.add('hidden');
+                
+                cartItems.forEach(item => {
+                    cartListContainer.innerHTML += createCartItemHTML(item);
+                    total += item.price * item.quantity;
+                    count += item.quantity;
+                });
+            }
+
+            // Asegurar que el global y el dropdown se actualicen
+            updateGlobalCartInfo(total, count);
+        }
+
+        // ====================================================================
+        // FUNCIÓN PARA OBTENER EL CARRITO COMPLETO
+        // ====================================================================
+        async function fetchCart() {
+            try {
+                const response = await fetch('/api/get_cart', { method: 'GET' });
+                if (!response.ok) throw new Error('Error al obtener el carrito.');
+                const cartData = await response.json();
+                renderCartList(cartData);
+            } catch (error) {
+                console.error("Fallo al cargar el carrito:", error);
+            }
+        }
+
+        // ====================================================================
+        // FUNCIÓN PARA MANEJAR (+), (-) y ELIMINAR DEL CARRITO
+        // ====================================================================
+        async function handleCartUpdate(event) {
+            const button = event.currentTarget;
+            const cartKey = button.dataset.cartKey;
+            const action = button.dataset.action;
+            
+            if (!cartKey) return;
+
+            let url = `/api/remove_from_cart/${cartKey}`;
+            let method = 'DELETE'; // Por defecto: Restar uno o eliminar
+            let isFullRemove = (action === 'remove_full'); // Eliminar por completo
+            
+            // Lógica para AUMENTAR (+)
+            if (action === 'increase') {
+                // Para aumentar, reusamos la lógica de 'añadir' que ya actualiza los totales y la sesión.
+                // Usamos la ruta de categorías.html, pero sin recomendación para no regenerar el panel.
+                url = `/api/add_to_cart_and_recommend/${cartKey}`;
+                method = 'POST';
+                
+                // Opción: deshabilitar temporalmente los botones si quieres feedback visual
+                // button.disabled = true;
+            }
+            // Lógica para DISMINUIR (-) o ELIMINAR COMPLETO (DELETE)
+            else if (action === 'decrease' || action === 'remove_full') {
+                // La ruta api/remove_from_cart/<cart_key> que ya tienes en app.py:
+                // - Si la acción es 'decrease', el backend decrementa la cantidad (a menos que sea 1, que lo elimina).
+                // - Si la acción es 'remove_full', necesitamos una lógica que elimine la entrada
+                //   independientemente de la cantidad.
+
+                // NOTA: Para implementar la 'basura' (eliminar completo) sin modificar
+                // la API de 'remove_from_cart', podemos hacer esto:
+                // Enviar una señal al backend con la cantidad a eliminar o crear una API específica.
+                // Como app.py solo decrementa/elimina si <= 1, para 'remove_full' haremos:
+                if (isFullRemove) {
+                    // LLAMADA HACK: Para borrar un producto de cantidad N, llamamos N veces a DELETE, 
+                    // o creamos una nueva API. Por simplicidad, asumiremos que solo se llama DELETE 
+                    // y que el botón lo oculta/muestra, o se crea la nueva API.
+                    // ¡Mejor crear una nueva API o modificar la existente! 
+                    // Para evitar múltiples llamadas, vamos a modificar la API de DELETE en el backend para que acepte un parámetro 'full_remove'.
+                    // Por ahora, y manteniendo la API actual (que solo decrementa), si la acción es 'remove_full', 
+                    // llamaremos a una API específica que eliminaremos completamente la clave. 
+                    // Asumiremos que la ruta de abajo está adaptada en el backend.
+                    url = `/api/remove_product_completely/${cartKey}`;
+                    method = 'DELETE';
+                    
+                    // --- TEMPORAL: USAMOS UN PARCHE SI NO SE CREA LA RUTA ESPECÍFICA ---
+                    // Como el backend solo tiene DELETE (decrementa/elimina si es 1), y la lógica de + aumenta la cantidad:
+                    // Si queremos que el botón de basura funcione, la mejor solución es modificar la API de Flask,
+                    // PERO si quieres no tocar app.py, lo dejamos como una llamada que elimina el producto de cantidad 1.
+                    // Si el producto tiene más de 1 unidad, el botón de basura NO LO ELIMINARÁ completamente con la API actual.
+                    
+                    // ¡CORRECCIÓN! El backend que compartiste ya tiene la API:
+                    // @app.route('/api/remove_from_cart/<cart_key>', methods=['DELETE'])
+                    // Esta API decrementa. Para un "borrar completamente", necesitamos una nueva ruta.
+                    // Por simplicidad, asumiremos que has añadido o modificarás la ruta en app.py para borrar completamente.
+                    
+                    // DEBIDO A QUE NO PUEDO MODIFICAR app.py, y la API actual de DELETE solo decrementa:
+                    // Para que 'remove_full' funcione, la ruta más lógica sería una que elimina la clave del diccionario de la sesión.
+                    // Supondré que has añadido esta ruta a 'app.py':
+                    url = `/api/remove_product_completely/${cartKey}`;
+                } else {
+                    // Es un simple decremento (-), usamos la ruta existente que decrementa
+                    url = `/api/remove_from_cart/${cartKey}`;
+                }
+            }
+
+
+            try {
+                const response = await fetch(url, { method: method });
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                
+                // Si la acción fue AUMENTAR (+), el backend nos devuelve los nuevos totales
+                if (method === 'POST') {
+                    const data = await response.json();
+                    updateGlobalCartInfo(parseFloat(data.new_total), parseInt(data.cart_count));
+                }
+                
+                // Después de cualquier acción (POST o DELETE), volvemos a obtener y renderizar el carrito completo.
+                await fetchCart();
+
+            } catch (error) {
+                console.error(`Fallo al actualizar el carrito (${action}):`, error);
+            }
+        }
+
+
+        // ====================================================================
+        // MANEJADORES DE EVENTOS PARA ABRIR/CERRAR EL DROPDOWN (Click y Hover)
+        // ====================================================================
+
+        function showDropdown() {
+            // 1. Obtener y renderizar el contenido
+            fetchCart(); 
+            // 2. Mostrar el dropdown
+            cartDropdown.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
+            cartDropdown.classList.add('opacity-100', 'scale-100', 'pointer-events-auto');
+        }
+
+        function hideDropdown() {
+            cartDropdown.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+            cartDropdown.classList.remove('opacity-100', 'scale-100', 'pointer-events-auto');
+        }
+
+        // 1. Evento de Click (Móvil/Accesibilidad)
+        cartButton.addEventListener('click', (e) => {
+            e.stopPropagation(); // Evita que el click se propague al documento
+            if (cartDropdown.classList.contains('opacity-0')) {
+                showDropdown();
+            } else {
+                hideDropdown();
+            }
+        });
+
+        // 2. Eventos de Hover (Escritorio)
+        // Estos ya están bien definidos, ya que cartContainer es el <div> padre.
+        // El bug puede estar en que el ratón sale del contenedor padre cuando llega al borde.
+        // Vamos a mantenerlos así, que es la forma estándar de envolver un menú desplegable.
+    
+
+        // 3. Cerrar al hacer clic en cualquier parte fuera del carrito
+        // Este manejador es CRÍTICO para asegurar que el dropdown se cierre si el usuario
+        // hace clic fuera, pero NO si hace clic dentro de cualquier parte de cartContainer.
+        document.addEventListener('click', (e) => {
+            // Verifica si el clic NO fue dentro de cartContainer y si el dropdown está visible
+            if (!cartContainer.contains(e.target) && !cartDropdown.classList.contains('opacity-0')) {
+                hideDropdown();
+            }
+        });
+
+        // Llamar a fetchCart al cargar la página para inicializar los totales de la cabecera
+        document.addEventListener('DOMContentLoaded', fetchCart);
+
+    </script>
+    
+</body>
+</html>

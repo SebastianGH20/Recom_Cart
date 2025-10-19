@@ -1,0 +1,5780 @@
+{
+  "Pasta y fideos": [
+    {
+      "nombre": "Receta Boloñesa/Tomate y Carne",
+      "slots": [
+        {"categoria_n3": "Salsas para pasta", "cap": 1},
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Queso rallado", "score": 5.0, "categoria_n3": "Queso rallado"},
+        {"nombre_contiene": "Tomate frito", "score": 4.5, "categoria_n3": "Salsas para pasta"}
+      ]
+    },
+    {
+      "nombre": "Receta Pesto/Aceite",
+      "slots": [
+        {"categoria_n3": "Otras salsas", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1, "opcional": true},
+        {"categoria_n3": "Queso curado", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Pesto", "score": 5.0, "categoria_n3": "Otras salsas"}
+      ]
+    },
+    {
+      "nombre": "Receta Carbonara",
+      "slots": [
+        {"categoria_n3": "Bacón", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso curado", "cap": 1},
+        {"categoria_n3": "Pimienta", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Panceta|Bacon", "score": 5.0, "categoria_n3": "Bacón"},
+        {"nombre_contiene": "Parmesano|Pecorino", "score": 5.0, "categoria_n3": "Queso curado"}
+      ]
+    },
+    {
+      "nombre": "Receta Marinera (Atún o Marisco)",
+      "slots": [
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Marisco", "cap": 1, "opcional": true},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Receta Ensalada de Pasta",
+      "slots": [
+        {"categoria_n3": "Jamón cocido", "cap": 1},
+        {"categoria_n3": "Conservas verdura", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Maíz|Guisantes", "score": 4.0, "categoria_n3": "Conservas verdura"}
+      ]
+    }
+  ],
+  "Detergente y suavizante ropa": [
+    {
+      "nombre": "Uso Básico y Suavizante",
+      "slots": [
+        {"categoria_n3": "Suavizante", "cap": 2},
+        {"categoria_n3": "Quitamanchas", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Suavizante concentrado", "score": 4.5, "categoria_n3": "Suavizante"}
+      ]
+    },
+    {
+      "nombre": "Tratamiento Específico (Color/Antical)",
+      "slots": [
+        {"categoria_n3": "Activador y antical lavadora", "cap": 2},
+        {"categoria_n3": "Quitamanchas", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "anti-transferencia|color", "score": 5.0, "categoria_n3": "Activador y antical lavadora"}
+      ]
+    },
+    {
+      "nombre": "Uso Ropa Blanca",
+      "slots": [
+        {"categoria_n3": "Lejía", "cap": 1},
+        {"categoria_n3": "Quitamanchas", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "oxígeno activo|blanqueador", "score": 5.0, "categoria_n3": "Quitamanchas"}
+      ]
+    },
+    {
+      "nombre": "Uso Ropa Delicada (Lana/Mano)",
+      "slots": [
+        {"categoria_n3": "Detergente lavado a mano", "cap": 1},
+        {"categoria_n3": "Suavizante", "cap": 1},
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "delicad", "score": 5.0, "categoria_n3": "Detergente lavado a mano"}
+      ]
+    }
+  ],
+  "Aceite, vinagre y sal": [
+    {
+      "nombre": "Aliño de Ensalada Básico",
+      "slots": [
+        {"categoria_n3": "Vinagre y otros aderezos", "cap": 1},
+        {"categoria_n3": "Sal y bicarbonato", "cap": 1},
+        {"categoria_n3": "Lechuga", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Base de Sofrito",
+      "slots": [
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Calabacín y pimiento", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Sal y bicarbonato", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Freír",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Carne rebozada", "cap": 1, "opcional": true},
+        {"categoria_n3": "Pescado rebozado", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Desayuno/Tostada (Pan con Tomate)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1},
+        {"categoria_n3": "Jamón serrano", "cap": 1, "opcional": true},
+        {"categoria_n3": "Café molido", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Aliño Especial (Vinagreta)",
+      "slots": [
+        {"categoria_n3": "Vinagre y otros aderezos", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1, "opcional": true},
+        {"categoria_n3": "Mostaza", "cap": 1, "opcional": true},
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Módena|Balsámico", "score": 5.0, "categoria_n3": "Vinagre y otros aderezos"}
+      ]
+    }
+  ],
+  "Aceitunas y encurtidos": [
+    {
+      "nombre": "Aperitivo Básico (Cerveza)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Cerveza botella y botellín", "cap": 1},
+        {"categoria_n3": "Berberechos y almejas", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Vermut)",
+      "slots": [
+        {"categoria_n3": "Vermouth y aperitivos", "cap": 1},
+        {"categoria_n3": "Tónica y bitter", "cap": 1, "opcional": true},
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Cítricos", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Naranja", "score": 4.0, "categoria_n3": "Cítricos"}
+      ]
+    },
+    {
+      "nombre": "Uso en Ensaladilla Rusa",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Conservas verdura", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso en Pizza/Pasta",
+      "slots": [
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Aceitunas negras", "cap": 1}
+      ]
+    }
+  ],
+  "Acondicionador y mascarilla": [
+    {
+      "nombre": "Rutina de Ducha Básica",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Gel", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Rutina Reparación Intensiva",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Sérum y otros", "cap": 1},
+        {"categoria_n3": "Aceite y crema", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Repar|Keratina", "score": 4.5, "categoria_n3": "Champú"}
+      ]
+    },
+    {
+      "nombre": "Rutina Pelo Teñido",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Coloración rubio", "cap": 1, "opcional": true},
+        {"categoria_n3": "Retoca raíces y otros", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Color|Teñido", "score": 5.0, "categoria_n3": "Champú"}
+      ]
+    },
+    {
+      "nombre": "Rutina Styling (Rizos/Liso)",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Espuma y laca", "cap": 1},
+        {"categoria_n3": "Gomina y cera", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Rizo|Liso", "score": 4.0, "categoria_n3": "Champú"}
+      ]
+    }
+  ],
+  "Afeitado y cuidado para hombre": [
+    {
+      "nombre": "Rutina Post-Afeitado",
+      "slots": [
+        {"categoria_n3": "After shave", "cap": 1},
+        {"categoria_n3": "Desodorante Spray", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Afeitado Completo (Manual)",
+      "slots": [
+        {"categoria_n3": "Maquinillas de afeitar", "cap": 1},
+        {"categoria_n3": "Recambios maquinilla de afeitar", "cap": 1, "opcional": true},
+        {"categoria_n3": "Espuma de afeitar", "cap": 1},
+        {"categoria_n3": "After shave", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Barba",
+      "slots": [
+        {"categoria_n3": "Champú y jabón", "cap": 1},
+        {"categoria_n3": "Aceite y crema", "cap": 1},
+        {"categoria_n3": "Accesorios", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Barba", "score": 5.0, "categoria_n3": "Aceite y crema"}
+      ]
+    },
+    {
+      "nombre": "Rutina Higiene Hombre",
+      "slots": [
+        {"categoria_n3": "Gel", "cap": 1},
+        {"categoria_n3": "Desodorante Spray", "cap": 1},
+        {"categoria_n3": "Perfume y colonia hombre", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Facial Hombre",
+      "slots": [
+        {"categoria_n3": "Crema y gel de cara", "cap": 1},
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Contorno de ojos", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Agua": [
+    {
+      "nombre": "Consumo Saborizado",
+      "slots": [
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1},
+        {"categoria_n3": "Otros refrescos sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Deportivo",
+      "slots": [
+        {"categoria_n3": "Isotónico", "cap": 1},
+        {"categoria_n3": "Barritas de cereales", "cap": 1},
+        {"categoria_n3": "Plátano y uva", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Preparar Bebidas Calientes",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Infusiones", "cap": 1},
+        {"categoria_n3": "Leche en polvo", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Alimentación Infantil",
+      "slots": [
+        {"categoria_n3": "Leche Infantil", "cap": 1},
+        {"categoria_n3": "Papillas", "cap": 1},
+        {"categoria_n3": "Biberón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso en Cóctel (Agua con Gas)",
+      "slots": [
+        {"categoria_n3": "Agua con gas", "cap": 1},
+        {"categoria_n3": "Ginebra", "cap": 1, "opcional": true},
+        {"categoria_n3": "Vermouth y aperitivos", "cap": 1, "opcional": true},
+        {"categoria_n3": "Cítricos", "cap": 1}
+      ]
+    }
+  ],
+  "Alimentación infantil": [
+    {
+      "nombre": "Preparación Biberón (Leche)",
+      "slots": [
+        {"categoria_n3": "Leche Infantil", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Biberón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación Biberón (Papilla)",
+      "slots": [
+        {"categoria_n3": "Papillas", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Biberón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Comida/Cena (Tarritos)",
+      "slots": [
+        {"categoria_n3": "Tarritos salados", "cap": 2},
+        {"categoria_n3": "Tarritos de fruta", "cap": 1},
+        {"categoria_n3": "Yogures y postres infantiles", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Higiene y Cuidado (Hora de comer)",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Chupete", "cap": 1, "opcional": true},
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Higiene (Cambio Pañal)",
+      "slots": [
+        {"categoria_n3": "Pañal talla de 0 a 3", "cap": 1},
+        {"categoria_n3": "Pañal talla de 4 a XL", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Aceite y crema", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Arreglos": [
+    {
+      "nombre": "Complemento de Costura",
+      "slots": [
+        {"categoria_n3": "Accesorios", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado de la Ropa",
+      "slots": [
+        {"categoria_n3": "Planchado", "cap": 1},
+        {"categoria_n3": "Quitamanchas", "cap": 1},
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Almacenaje de Ropa",
+      "slots": [
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado de Calzado",
+      "slots": [
+        {"categoria_n3": "Limpieza de calzado", "cap": 1},
+        {"categoria_n3": "Accesorios", "cap": 1}
+      ]
+    }
+  ],
+  "Arroz": [
+    {
+      "nombre": "Paella de Marisco",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Marisco", "cap": 2},
+        {"categoria_n3": "Colorante y pimentón", "cap": 1},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Paella|Pescado", "score": 5.0, "categoria_n3": "Caldo líquido"}
+      ]
+    },
+    {
+      "nombre": "Arroz a la Cubana",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Bacón", "cap": 1, "opcional": true},
+        {"categoria_n3": "Plátano y uva", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Arroz con Pollo",
+      "slots": [
+        {"categoria_n3": "Pollo", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Colorante y pimentón", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Pollo", "score": 5.0, "categoria_n3": "Caldo líquido"}
+      ]
+    },
+    {
+      "nombre": "Guarnición/Ensalada de Arroz",
+      "slots": [
+        {"categoria_n3": "Conservas verdura", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1, "opcional": true},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Maíz|Guisantes", "score": 4.0, "categoria_n3": "Conservas verdura"}
+      ]
+    },
+    {
+      "nombre": "Arroz Oriental (Tres Delicias)",
+      "slots": [
+        {"categoria_n3": "Salsas orientales", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Jamón cocido", "cap": 1},
+        {"categoria_n3": "Conservas verdura", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Soja|Soya", "score": 5.0, "categoria_n3": "Salsas orientales"}
+      ]
+    }
+  ],
+  "Arroz y pasta": [
+    {
+      "nombre": "Ensalada de Pasta/Arroz",
+      "slots": [
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Otras salsas", "cap": 1},
+        {"categoria_n3": "Conservas verdura", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Mayonesa|Salsa rosa", "score": 4.5, "categoria_n3": "Otras salsas"},
+        {"nombre_contiene": "Maíz", "score": 4.0, "categoria_n3": "Conservas verdura"}
+      ]
+    },
+    {
+      "nombre": "Pasta con Tomate y Carne",
+      "slots": [
+        {"categoria_n3": "Salsas para pasta", "cap": 1},
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Tomate frito|Tomate triturado", "score": 5.0, "categoria_n3": "Salsas para pasta"},
+        {"nombre_contiene": "Picada", "score": 5.0, "categoria_n3": "Carne"}
+      ]
+    },
+    {
+      "nombre": "Pasta Carbonara",
+      "slots": [
+        {"categoria_n3": "Bacón", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Pasta al Pesto",
+      "slots": [
+        {"categoria_n3": "Otras salsas", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1, "opcional": true}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Pesto", "score": 5.0, "categoria_n3": "Otras salsas"}
+      ]
+    },
+    {
+      "nombre": "Arroz con Verduras",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Sazonadores", "cap": 1}
+      ]
+    }
+  ],
+  "Atún y otras conservas de pescado": [
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Conservas verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Sándwich o Bocadillo",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Empanada o Relleno",
+      "slots": [
+        {"categoria_n3": "Masas", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Hojaldre|Empanada", "score": 5.0, "categoria_n3": "Masas"}
+      ]
+    },
+    {
+      "nombre": "Pasta con Atún",
+      "slots": [
+        {"categoria_n3": "Macarrones, pajaritas y hélices", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Conservas)",
+      "slots": [
+        {"categoria_n3": "Picos", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    }
+  ],
+  "Aves y jamón cocido": [
+    {
+      "nombre": "Sándwich Frío",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Sándwich Caliente (Mixto)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Ensalada Completa",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Pizza",
+      "slots": [
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Tortilla o Revuelto",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Aves y pollo": [
+    {
+      "nombre": "Pollo a la Plancha (Básico)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Pollo al Ajillo",
+      "slots": [
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1},
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Pollo al Curry",
+      "slots": [
+        {"categoria_n3": "Salsas orientales", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Arroz", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Curry", "score": 5.0, "categoria_n3": "Salsas orientales"}
+      ]
+    },
+    {
+      "nombre": "Fajitas de Pollo",
+      "slots": [
+        {"categoria_n3": "Pan de hamburguesa y wrap", "cap": 1},
+        {"categoria_n3": "Calabacín y pimiento", "cap": 1},
+        {"categoria_n3": "Sazonadores", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Fajita|Wrap", "score": 5.0, "categoria_n3": "Pan de hamburguesa y wrap"},
+        {"nombre_contiene": "Sazonador Fajita", "score": 5.0, "categoria_n3": "Sazonadores"}
+      ]
+    },
+    {
+      "nombre": "Pollo Empanado",
+      "slots": [
+        {"categoria_n3": "Pan rallado", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Azúcar y edulcorante": [
+    {
+      "nombre": "Uso en Bebidas (Café/Té)",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Infusiones", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Levadura y preparado repostería", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Lácteos",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Fruta",
+      "slots": [
+        {"categoria_n3": "Otras frutas", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Fresa|Fresón", "score": 4.0, "categoria_n3": "Otras frutas"}
+      ]
+    },
+    {
+      "nombre": "Uso Salsas (Caramelo)",
+      "slots": [
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    }
+  ],
+  "Bacón y salchichas": [
+    {
+      "nombre": "Uso Desayuno (Inglés)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Alubias", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Pasta (Carbonara)",
+      "slots": [
+        {"categoria_n3": "Spaghetti y tallarines", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pizza",
+      "slots": [
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Revuelto o Tortilla",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Guiso (Lentejas)",
+      "slots": [
+        {"categoria_n3": "Lentejas y otros", "cap": 1},
+        {"categoria_n3": "Chorizo", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1}
+      ]
+    }
+  ],
+  "Bases de maquillaje y corrector": [
+    {
+      "nombre": "Aplicación y Acabado",
+      "slots": [
+        {"categoria_n3": "Pinceles y brochas", "cap": 1},
+        {"categoria_n3": "Polvos", "cap": 1},
+        {"categoria_n3": "Colorete", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación de la Piel",
+      "slots": [
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Correctores y prebase", "cap": 1},
+        {"categoria_n3": "Limpieza de cara", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Retirada de Maquillaje",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Aceite y crema", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Look Completo (Ojos y Labios)",
+      "slots": [
+        {"categoria_n3": "Máscara de pestañas", "cap": 1},
+        {"categoria_n3": "Pintalabios mate", "cap": 1},
+        {"categoria_n3": "Sombra de ojos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado de Herramientas",
+      "slots": [
+        {"categoria_n3": "Jabón de manos", "cap": 1},
+        {"categoria_n3": "Esponjas", "cap": 1},
+        {"categoria_n3": "Pinceles y brochas", "cap": 1}
+      ]
+    }
+  ],
+  "Berberechos y mejillones": [
+    {
+      "nombre": "Aperitivo (Vino Blanco/Sidra)",
+      "slots": [
+        {"categoria_n3": "Sidra", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Vermouth)",
+      "slots": [
+        {"categoria_n3": "Vermouth y aperitivos", "cap": 1},
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pasta Marinera",
+      "slots": [
+        {"categoria_n3": "Spaghetti y tallarines", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Arroz (Paella)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Marisco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Relleno Empanada",
+      "slots": [
+        {"categoria_n3": "Masas", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    }
+  ],
+  "Biberón y chupete": [
+    {
+      "nombre": "Alimentación (Leche)",
+      "slots": [
+        {"categoria_n3": "Leche Infantil", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene y Esterilización",
+      "slots": [
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Limpia biberones", "score": 5.0, "categoria_n3": "Otros utensilios de limpieza"}
+      ]
+    },
+    {
+      "nombre": "Alimentación (Papilla)",
+      "slots": [
+        {"categoria_n3": "Papillas", "cap": 1},
+        {"categoria_n3": "Tarritos de fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado del Bebé",
+      "slots": [
+        {"categoria_n3": "Pañal talla de 0 a 3", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Postre o Zumo",
+      "slots": [
+        {"categoria_n3": "Yogures y postres infantiles", "cap": 1},
+        {"categoria_n3": "Smoothie", "cap": 1}
+      ]
+    }
+  ],
+  "Bollería de horno": [
+    {
+      "nombre": "Desayuno (Café)",
+      "slots": [
+        {"categoria_n3": "Café molido", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Desayuno (Untar)",
+      "slots": [
+        {"categoria_n3": "Mermelada", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Cremas de untar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Merienda (Zumo/Batido)",
+      "slots": [
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Naranja", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Lácteo",
+      "slots": [
+        {"categoria_n3": "Yogures líquidos", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ocasión Especial",
+      "slots": [
+        {"categoria_n3": "Tartas", "cap": 1},
+        {"categoria_n3": "Velas", "cap": 1},
+        {"categoria_n3": "Cava brut", "cap": 1}
+      ]
+    }
+  ],
+  "Bollería envasada": [
+    {
+      "nombre": "Desayuno/Merienda (con Lácteo)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Café",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Café molido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Merienda Infantil (Zumo)",
+      "slots": [
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Yogures líquidos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Postre Rápido",
+      "slots": [
+        {"categoria_n3": "Natillas", "cap": 1},
+        {"categoria_n3": "Tarrinas", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Fruta",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Plátano y uva", "cap": 1}
+      ]
+    }
+  ],
+  "Bífidus": [
+    {
+      "nombre": "Uso con Cereales",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Cereales integrales y muesli", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Fruta Fresca",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Plátano y uva", "cap": 1},
+        {"categoria_n3": "Otras frutas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Frutos Secos y Miel",
+      "slots": [
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Conservas o Mermelada",
+      "slots": [
+        {"categoria_n3": "Mermelada", "cap": 1},
+        {"categoria_n3": "Conservas fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Base para Smoothie",
+      "slots": [
+        {"categoria_n3": "Fruta tropical", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    }
+  ],
+  "Cacao soluble y chocolate a la taza": [
+    {
+      "nombre": "Preparación (Desayuno)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Galletas desayuno", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Bollería",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Bollería envasada", "cap": 1},
+        {"categoria_n3": "Bollería dulce", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Churros o Bizcocho",
+      "slots": [
+        {"categoria_n3": "Churros", "cap": 1},
+        {"categoria_n3": "Levadura y preparado repostería", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Cobertura)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación (Nata)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1}
+      ]
+    }
+  ],
+  "Café cápsula y monodosis": [
+    {
+      "nombre": "Complementos de Café (Básico)",
+      "slots": [
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Complementos (Endulzantes)",
+      "slots": [
+        {"categoria_n3": "Edulcorante y otros", "cap": 1},
+        {"categoria_n3": "Leche condensada y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Dulce",
+      "slots": [
+        {"categoria_n3": "Bollería dulce", "cap": 1},
+        {"categoria_n3": "Bombones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Affogato)",
+      "slots": [
+        {"categoria_n3": "Tarrinas", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Vainilla", "score": 4.5, "categoria_n3": "Tarrinas"}
+      ]
+    },
+    {
+      "nombre": "Café con Hielo",
+      "slots": [
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    }
+  ],
+  "Café molido y en grano": [
+    {
+      "nombre": "Complementos de Café (Básico)",
+      "slots": [
+        {"categoria_n3": "Edulcorante y otros", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Desayuno",
+      "slots": [
+        {"categoria_n3": "Bollería dulce", "cap": 1},
+        {"categoria_n3": "Pan tostado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Tiramisú)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Queso untable", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Mascarpone", "score": 5.0, "categoria_n3": "Queso untable"}
+      ]
+    },
+    {
+      "nombre": "Preparación (Filtros)",
+      "slots": [
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Filtro café", "score": 5.0, "categoria_n3": "Otros utensilios de limpieza"}
+      ]
+    },
+    {
+      "nombre": "Uso Licores",
+      "slots": [
+        {"categoria_n3": "Brandy", "cap": 1},
+        {"categoria_n3": "Whisky", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Café soluble y otras bebidas": [
+    {
+      "nombre": "Preparación (Básico)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Galletas desayuno", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Preparación (Endulzar)",
+      "slots": [
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Edulcorante y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Café Helado",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento",
+      "slots": [
+        {"categoria_n3": "Bollería envasada", "cap": 1},
+        {"categoria_n3": "Pan de molde", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Bizcocho)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    }
+  ],
+  "Carne congelada": [
+    {
+      "nombre": "Guarnición (Patatas)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Salsas para carnes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Guarnición (Verdura)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Hamburguesa",
+      "slots": [
+        {"categoria_n3": "Pan de hamburguesa y wrap", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Ketchup", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Guiso",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Albóndigas",
+      "slots": [
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Pan rallado", "cap": 1}
+      ]
+    }
+  ],
+  "Cerdo": [
+    {
+      "nombre": "Cerdo al Horno (Lomo/Solomillo)",
+      "slots": [
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Guiso de Cerdo",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Pimienta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cerdo a la Plancha (Filetes)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Pinchos Morunos",
+      "slots": [
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Pimentón", "score": 5.0, "categoria_n3": "Hierbas aromáticas"}
+      ]
+    },
+    {
+      "nombre": "Cocido o Pote (Costillas/Panceta)",
+      "slots": [
+        {"categoria_n3": "Alubias", "cap": 1},
+        {"categoria_n3": "Chorizo", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1}
+      ]
+    }
+  ],
+  "Cereales": [
+    {
+      "nombre": "Desayuno (Lácteo Básico)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Bebidas vegetales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Desayuno (Yogur)",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Bífidus", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Topping (Fruta y Miel)",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Snack Infantil",
+      "slots": [
+        {"categoria_n3": "Yogures líquidos", "cap": 1},
+        {"categoria_n3": "Batidos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Topping Postre",
+      "slots": [
+        {"categoria_n3": "Tarrinas", "cap": 1},
+        {"categoria_n3": "Postres de soja", "cap": 1}
+      ]
+    }
+  ],
+  "Cerveza": [
+    {
+      "nombre": "Aperitivo Básico",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Conservas)",
+      "slots": [
+        {"categoria_n3": "Berberechos y almejas", "cap": 1},
+        {"categoria_n3": "Mejillones", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Comida (Pizza/Hamburguesa)",
+      "slots": [
+        {"categoria_n3": "Pizzas", "cap": 1},
+        {"categoria_n3": "Hamburguesas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Picoteo (Queso y Embutido)",
+      "slots": [
+        {"categoria_n3": "Queso curado", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1},
+        {"categoria_n3": "Picos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación (Clara/Shandy)",
+      "slots": [
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Limón", "score": 4.5, "categoria_n3": "Refresco de naranja y de limón"}
+      ]
+    }
+  ],
+  "Cerveza sin alcohol": [
+    {
+      "nombre": "Aperitivo Básico",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Encurtidos)",
+      "slots": [
+        {"categoria_n3": "Aceitunas verdes", "cap": 1},
+        {"categoria_n3": "Pepinillos y otros encurtidos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Tapas",
+      "slots": [
+        {"categoria_n3": "Boquerón", "cap": 1},
+        {"categoria_n3": "Picos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Comida Ligera",
+      "slots": [
+        {"categoria_n3": "Ensalada preparada", "cap": 1},
+        {"categoria_n3": "Pescado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación (Clara sin)",
+      "slots": [
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Limón", "score": 4.5, "categoria_n3": "Refresco de naranja y de limón"}
+      ]
+    }
+  ],
+  "Champú": [
+    {
+      "nombre": "Rutina de Cuidado (Básico)",
+      "slots": [
+        {"categoria_n3": "Acondicionador", "cap": 2},
+        {"categoria_n3": "Gel", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Rutina de Reparación Intensiva",
+      "slots": [
+        {"categoria_n3": "Mascarilla", "cap": 1},
+        {"categoria_n3": "Sérum y otros", "cap": 1},
+        {"categoria_n3": "Aceite corporal", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Rutina de Peinado y Fijación",
+      "slots": [
+        {"categoria_n3": "Espuma y laca", "cap": 1},
+        {"categoria_n3": "Fijación cabello", "cap": 1},
+        {"categoria_n3": "Acondicionador", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina Anti-Caída/Anticaspa",
+      "slots": [
+        {"categoria_n3": "Sérum y otros", "cap": 1},
+        {"categoria_n3": "Fitoterapia", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Anticaída|Anticaspa", "score": 5.0, "categoria_n3": "Sérum y otros"}
+      ]
+    },
+    {
+      "nombre": "Cuidado Viaje/Post-Playa",
+      "slots": [
+        {"categoria_n3": "Protector solar y aftersun", "cap": 1},
+        {"categoria_n3": "Mascarilla", "cap": 1}
+      ]
+    }
+  ],
+  "Chicles y caramelos": [
+    {
+      "nombre": "Compra Impulso (Bebidas Frías)",
+      "slots": [
+        {"categoria_n3": "Bebidas frías", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para el Aliento",
+      "slots": [
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1},
+        {"categoria_n3": "Enjuague bucal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Viaje",
+      "slots": [
+        {"categoria_n3": "Kleenex y toallitas", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Ocasional",
+      "slots": [
+        {"categoria_n3": "Chocolatinas", "cap": 1},
+        {"categoria_n3": "Barritas de cereales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Garganta (Caramelos)",
+      "slots": [
+        {"categoria_n3": "Infusiones", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1}
+      ]
+    }
+  ],
+  "Chocolate": [
+    {
+      "nombre": "Postre/Merienda (Lácteo)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Galletas desayuno", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Bizcocho/Brownie)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Fondue de Fruta",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1, "opcional": true},
+        {"categoria_n3": "Melocotón y piña", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Caliente",
+      "slots": [
+        {"categoria_n3": "Infusiones", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cereal/Topping",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    }
+  ],
+  "Coloración cabello": [
+    {
+      "nombre": "Cuidado Post-Color (Rutina)",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Mascarilla", "cap": 1},
+        {"categoria_n3": "Acondicionador", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Mantenimiento del Color",
+      "slots": [
+        {"categoria_n3": "Retoca raíces y otros", "cap": 1},
+        {"categoria_n3": "Sérum y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación y Protección",
+      "slots": [
+        {"categoria_n3": "Guantes y otros", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Crema de cara", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Tratamiento de Brillo",
+      "slots": [
+        {"categoria_n3": "Aceite corporal", "cap": 1},
+        {"categoria_n3": "Sérum y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado para hombre",
+      "slots": [
+        {"categoria_n3": "Afeitado y cuidado para hombre", "cap": 1},
+        {"categoria_n3": "Champú", "cap": 1}
+      ]
+    }
+  ],
+  "Colorete y polvos": [
+    {
+      "nombre": "Rutina de Maquillaje (Base)",
+      "slots": [
+        {"categoria_n3": "Pinceles y brochas", "cap": 1},
+        {"categoria_n3": "Bases de maquillaje y corrector", "cap": 1},
+        {"categoria_n3": "Correctores y prebase", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acabado (Ojos y Cejas)",
+      "slots": [
+        {"categoria_n3": "Sombra de ojos", "cap": 1},
+        {"categoria_n3": "Lápiz de ojos", "cap": 1},
+        {"categoria_n3": "Máscara de pestañas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acabado (Labios)",
+      "slots": [
+        {"categoria_n3": "Pintalabios mate", "cap": 1},
+        {"categoria_n3": "Pintalabios brillo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Retirada de Maquillaje",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Herramientas de Aplicación",
+      "slots": [
+        {"categoria_n3": "Esponjas", "cap": 1},
+        {"categoria_n3": "Pinceles y brochas", "cap": 1}
+      ]
+    }
+  ],
+  "Conejo y cordero": [
+    {
+      "nombre": "Asado (Romero/Tomillo)",
+      "slots": [
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Guiso o Estofado",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Vino blanco de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cordero a la Plancha (Chuletillas)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Patatas fritas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Escabeche (Conejo)",
+      "slots": [
+        {"categoria_n3": "Vinagre y otros", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Paté (Conejo)",
+      "slots": [
+        {"categoria_n3": "Paté y sobrasada", "cap": 1},
+        {"categoria_n3": "Barra de pan", "cap": 1}
+      ]
+    }
+  ],
+  "Conservas de verdura y frutas": [
+    {
+      "nombre": "Uso Ensalada (Legumbres)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Legumbres", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso como Guarnición",
+      "slots": [
+        {"categoria_n3": "Pollo", "cap": 1},
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo (Pimientos/Espárragos)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Fruta en almíbar)",
+      "slots": [
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Sopas y Cremas",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Picatostes", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Cuidado corporal": [
+    {
+      "nombre": "Higiene y Cuidado Diario",
+      "slots": [
+        {"categoria_n3": "Gel", "cap": 1},
+        {"categoria_n3": "Desodorante", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina Post-Ducha (Hidratación)",
+      "slots": [
+        {"categoria_n3": "Crema corporal", "cap": 2},
+        {"categoria_n3": "Aceite corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Protección y Perfume",
+      "slots": [
+        {"categoria_n3": "Protector solar y aftersun", "cap": 1},
+        {"categoria_n3": "Perfume y colonia", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Manos y Pies",
+      "slots": [
+        {"categoria_n3": "Crema de manos", "cap": 1},
+        {"categoria_n3": "Manicura y pedicura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado e Higiene Íntima",
+      "slots": [
+        {"categoria_n3": "Compresa y salva slip", "cap": 1},
+        {"categoria_n3": "Gel de baño", "cap": 1}
+      ]
+    }
+  ],
+  "Cuidado e higiene facial": [
+    {
+      "nombre": "Rutina de Limpieza (Día/Noche)",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Tónico", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Protección Solar",
+      "slots": [
+        {"categoria_n3": "Protector solar y aftersun", "cap": 1},
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Sombrero", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Tratamiento Específico",
+      "slots": [
+        {"categoria_n3": "Mascarilla facial", "cap": 1},
+        {"categoria_n3": "Sérum y ampollas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Retirada de Maquillaje",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Aceite y crema", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Ojos y Labios",
+      "slots": [
+        {"categoria_n3": "Contorno de ojos", "cap": 1},
+        {"categoria_n3": "Bálsamo labial", "cap": 1}
+      ]
+    }
+  ],
+  "Depilación": [
+    {
+      "nombre": "Rutina (Antes y Después)",
+      "slots": [
+        {"categoria_n3": "Bandas, cera y crema", "cap": 1},
+        {"categoria_n3": "Aceite corporal", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Herramientas de Afeitado",
+      "slots": [
+        {"categoria_n3": "Maquinillas de afeitar", "cap": 1},
+        {"categoria_n3": "Recambios maquinilla de afeitar", "cap": 1},
+        {"categoria_n3": "Espuma y gel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado para Hombre",
+      "slots": [
+        {"categoria_n3": "Afeitado y cuidado para hombre", "cap": 1},
+        {"categoria_n3": "After shave", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza y Accesorios",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Accesorios", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Exfoliación",
+      "slots": [
+        {"categoria_n3": "Gel de baño", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Exfoliante", "score": 5.0, "categoria_n3": "Gel de baño"}
+      ]
+    }
+  ],
+  "Desodorante": [
+    {
+      "nombre": "Rutina de Higiene (Básico)",
+      "slots": [
+        {"categoria_n3": "Gel", "cap": 1},
+        {"categoria_n3": "Perfume y colonia mujer", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Personal (Hombre)",
+      "slots": [
+        {"categoria_n3": "Afeitado y cuidado para hombre", "cap": 1},
+        {"categoria_n3": "After shave", "cap": 1},
+        {"categoria_n3": "Perfume y colonia hombre", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Corporal y Piel",
+      "slots": [
+        {"categoria_n3": "Crema corporal", "cap": 1},
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Post-Deporte",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Gel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Control de Olores",
+      "slots": [
+        {"categoria_n3": "Ambientador spray", "cap": 1},
+        {"categoria_n3": "Limpieza ropa", "cap": 1}
+      ]
+    }
+  ],
+  "Embutido": [
+    {
+      "nombre": "Uso Bocadillo (Básico)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Queso tierno", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Aperitivo/Tapas (Curado)",
+      "slots": [
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Picos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Revuelto/Pizza)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Pan de molde", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Embutido curado": [
+    {
+      "nombre": "Aperitivo/Tapas (Clásico)",
+      "slots": [
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1},
+        {"categoria_n3": "Picos", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Tabla de Queso y Embutido",
+      "slots": [
+        {"categoria_n3": "Queso curado", "cap": 2},
+        {"categoria_n3": "Pan tostado", "cap": 1},
+        {"categoria_n3": "Vino tinto", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Legumbres)",
+      "slots": [
+        {"categoria_n3": "Lentejas y otros", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Caldo en pastillas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Huevos Rotos",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pizza/Tosta",
+      "slots": [
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Tomate triturado", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    }
+  ],
+  "Empanados y elaborados": [
+    {
+      "nombre": "Guarnición (Patatas y Salsas)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Ketchup", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Guarnición (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Pan tostado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Arroz",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1}
+      ]
+    }
+  ],
+  "Especias": [
+    {
+      "nombre": "Uso Cocina (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Carne/Pescado",
+      "slots": [
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Canela/Vainilla)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Arroz (Azafrán/Cúrcuma)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Platos Preparados",
+      "slots": [
+        {"categoria_n3": "Platos preparados calientes", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Estropajo, bayeta y guantes": [
+    {
+      "nombre": "Limpieza de Vajilla",
+      "slots": [
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1},
+        {"categoria_n3": "Secado y escurrido", "cap": 1},
+        {"categoria_n3": "Estropajo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza de Hogar (Cocina)",
+      "slots": [
+        {"categoria_n3": "Limpiahogar", "cap": 1},
+        {"categoria_n3": "Limpiacristales", "cap": 1},
+        {"categoria_n3": "Guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza de Baño",
+      "slots": [
+        {"categoria_n3": "Limpieza baño y wc", "cap": 1},
+        {"categoria_n3": "Desatascador", "cap": 1},
+        {"categoria_n3": "Bayeta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza de Suelos",
+      "slots": [
+        {"categoria_n3": "Limpiahogar", "cap": 1},
+        {"categoria_n3": "Lejía", "cap": 1},
+        {"categoria_n3": "Bayeta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Recambio y Almacenamiento",
+      "slots": [
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Secado y escurrido", "cap": 1}
+      ]
+    }
+  ],
+  "Fijación cabello": [
+    {
+      "nombre": "Rutina de Peinado",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Acondicionador", "cap": 1},
+        {"categoria_n3": "Peine", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Peinado Formal",
+      "slots": [
+        {"categoria_n3": "Espuma y laca", "cap": 1},
+        {"categoria_n3": "Sérum y otros", "cap": 1},
+        {"categoria_n3": "Guantes y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Mantenimiento Cabello (Graso)",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Maquillaje",
+      "slots": [
+        {"categoria_n3": "Lápiz de ojos", "cap": 1},
+        {"categoria_n3": "Pinceles y brochas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Cabello Teñido",
+      "slots": [
+        {"categoria_n3": "Coloración cabello", "cap": 1},
+        {"categoria_n3": "Mascarilla", "cap": 1}
+      ]
+    }
+  ],
+  "Fitoterapia": [
+    {
+      "nombre": "Uso Complementario (Básico)",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Infusiones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Alimentos",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Ayuno",
+      "slots": [
+        {"categoria_n3": "Cereales integrales y muesli", "cap": 1},
+        {"categoria_n3": "Bebidas vegetales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Digestivo",
+      "slots": [
+        {"categoria_n3": "Manzanilla", "cap": 1},
+        {"categoria_n3": "Edulcorante y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso en Repostería",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    }
+  ],
+  "Flan y natillas": [
+    {
+      "nombre": "Uso Postre (Básico)",
+      "slots": [
+        {"categoria_n3": "Galletas desayuno", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Nata)",
+      "slots": [
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Chocolate)",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Fruta",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Plátano y uva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Relleno)",
+      "slots": [
+        {"categoria_n3": "Masas", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    }
+  ],
+  "Fruta": [
+    {
+      "nombre": "Uso Desayuno (Básico)",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Cereales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Merienda (Lácteo)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Zumo/Smoothie",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Naranja", "cap": 1}
+      ]
+    }
+  ],
+  "Fruta variada": [
+    {
+      "nombre": "Uso Merienda (Lácteo)",
+      "slots": [
+        {"categoria_n3": "Postres de soja", "cap": 1},
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Topping)",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Bífidus", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Toque Dulce)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Postre (Fresco)",
+      "slots": [
+        {"categoria_n3": "Helados y sorbetes", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Agua Fresca",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Edulcorante y otros", "cap": 1, "opcional": true}
+      ]
+    }
+  ],
+  "Frutos secos y fruta desecada": [
+    {
+      "nombre": "Snack y Cerveza (Picoteo)",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Refresco de cola", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Muesli)",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Bebidas vegetales", "cap": 1},
+        {"categoria_n3": "Miel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre/Repostería",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Topping)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Recetas (Salsas y Guisos)",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    }
+  ],
+  "Galletas": [
+    {
+      "nombre": "Uso Desayuno (Básico)",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Mermelada", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Untar)",
+      "slots": [
+        {"categoria_n3": "Cremas de untar", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Base de Tarta)",
+      "slots": [
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Queso untable", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Postre",
+      "slots": [
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Tarrinas", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Salado (Aperitivo)",
+      "slots": [
+        {"categoria_n3": "Queso untable", "cap": 1},
+        {"categoria_n3": "Paté y sobrasada", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Salado|Crackers", "score": 5.0, "categoria_n3": "Galletas"}
+      ]
+    }
+  ],
+  "Gato": [
+    {
+      "nombre": "Alimentación (Dieta Mixta)",
+      "slots": [
+        {"categoria_n3": "Alimentación húmeda", "cap": 1},
+        {"categoria_n3": "Alimentación seca", "cap": 1},
+        {"categoria_n3": "Bebederos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene y Desechos",
+      "slots": [
+        {"categoria_n3": "Lecho", "cap": 1},
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Limpiahogar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado y Premios",
+      "slots": [
+        {"categoria_n3": "Aseo y cuidado", "cap": 1},
+        {"categoria_n3": "Snacks", "cap": 1},
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Accesorios y Entorno",
+      "slots": [
+        {"categoria_n3": "Juguetes", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Salud y Suplementos",
+      "slots": [
+        {"categoria_n3": "Antiparásitos", "cap": 1},
+        {"categoria_n3": "Fitoterapia", "cap": 1}
+      ]
+    }
+  ],
+  "Gazpacho y cremas": [
+    {
+      "nombre": "Uso Comida (Básico)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Picatostes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Comida (Topping)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Culinario (Sopa Fría)",
+      "slots": [
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Vinagre y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Plato Principal",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Pinchos y Brochetas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cena Ligera",
+      "slots": [
+        {"categoria_n3": "Ensalada preparada", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1}
+      ]
+    }
+  ],
+  "Gel y jabón de manos": [
+    {
+      "nombre": "Higiene Corporal (Ducha)",
+      "slots": [
+        {"categoria_n3": "Crema corporal", "cap": 1},
+        {"categoria_n3": "Esponjas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene y Cuidado",
+      "slots": [
+        {"categoria_n3": "Desodorante", "cap": 1},
+        {"categoria_n3": "Perfume y colonia", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Manos (Jabón de Manos)",
+      "slots": [
+        {"categoria_n3": "Crema de manos", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado e Higiene Íntima",
+      "slots": [
+        {"categoria_n3": "Compresa y salva slip", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aseo Personal (Viaje)",
+      "slots": [
+        {"categoria_n3": "Kleenex y toallitas", "cap": 1},
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1}
+      ]
+    }
+  ],
+  "Gelatina y otros postres": [
+    {
+      "nombre": "Uso Postre (Básico)",
+      "slots": [
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1},
+        {"categoria_n3": "Flan y natillas", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso en Repostería",
+      "slots": [
+        {"categoria_n3": "Queso untable", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Fruta Fresca",
+      "slots": [
+        {"categoria_n3": "Otras frutas", "cap": 1},
+        {"categoria_n3": "Naranja", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebida",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Decorativo",
+      "slots": [
+        {"categoria_n3": "Mermelada", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    }
+  ],
+  "Golosinas": [
+    {
+      "nombre": "Uso Lúdico (Refresco)",
+      "slots": [
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1},
+        {"categoria_n3": "Chicles y caramelos", "cap": 1},
+        {"categoria_n3": "Refresco de cola", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre/Celebración",
+      "slots": [
+        {"categoria_n3": "Tartas", "cap": 1},
+        {"categoria_n3": "Velas", "cap": 1},
+        {"categoria_n3": "Helados y sorbetes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Merienda Infantil",
+      "slots": [
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Yogures líquidos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Snack Salado",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Regalo o Detalle",
+      "slots": [
+        {"categoria_n3": "Bebidas frías", "cap": 1},
+        {"categoria_n3": "Bombones", "cap": 1}
+      ]
+    }
+  ],
+  "Hamburguesas y picadas": [
+    {
+      "nombre": "Uso Cena (Clásico)",
+      "slots": [
+        {"categoria_n3": "Pan de hamburguesa y wrap", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 2},
+        {"categoria_n3": "Queso lonchas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cena (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Boloñesa)",
+      "slots": [
+        {"categoria_n3": "Spaghetti y tallarines", "cap": 1},
+        {"categoria_n3": "Salsas para pasta", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Albóndigas)",
+      "slots": [
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Pan rallado", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Relleno)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Base de pizza", "cap": 1}
+      ]
+    }
+  ],
+  "Harina y preparado repostería": [
+    {
+      "nombre": "Uso Repostería (Bizcocho/Magdalena)",
+      "slots": [
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Levadura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería (Masa)",
+      "slots": [
+        {"categoria_n3": "Levadura", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Rebozado (Salado)",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Espesante (Salsas/Guisos)",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pizza/Pan",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Helados": [
+    {
+      "nombre": "Acompañamiento Postre (Topping)",
+      "slots": [
+        {"categoria_n3": "Salsas de postre", "cap": 1},
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Merienda/Desayuno",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Churros", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso con Bollería",
+      "slots": [
+        {"categoria_n3": "Bollería envasada", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso para Batido/Smoothie",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Smoothie", "cap": 1},
+        {"categoria_n3": "Fruta congelada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Celebración",
+      "slots": [
+        {"categoria_n3": "Vino espumoso y cava", "cap": 1},
+        {"categoria_n3": "Barras de helado y barquillos", "cap": 1}
+      ]
+    }
+  ],
+  "Hielo": [
+    {
+      "nombre": "Uso Bebidas (Combinado)",
+      "slots": [
+        {"categoria_n3": "Refresco de cola", "cap": 1},
+        {"categoria_n3": "Ginebra", "cap": 1},
+        {"categoria_n3": "Tónica", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebidas (Refrescos)",
+      "slots": [
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebidas (Café/Té)",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Infusiones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Conservación",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Bolsas de basura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso cócteles (Fruta)",
+      "slots": [
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1},
+        {"categoria_n3": "Picos", "cap": 1}
+      ]
+    }
+  ],
+  "Higiene bucal": [
+    {
+      "nombre": "Rutina Diaria (Completa)",
+      "slots": [
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1},
+        {"categoria_n3": "Enjuague bucal", "cap": 1},
+        {"categoria_n3": "Colutorio e hilo dental", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene y Premios (Niños)",
+      "slots": [
+        {"categoria_n3": "Golosinas", "cap": 1},
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Dientes Sensibles",
+      "slots": [
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1},
+        {"categoria_n3": "Enjuague bucal", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Sensible", "score": 5.0, "categoria_n3": "Cepillo y pasta de dientes"}
+      ]
+    },
+    {
+      "nombre": "Higiene de Viaje",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Kleenex y toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado para Dentadura",
+      "slots": [
+        {"categoria_n3": "Aseo y cuidado", "cap": 1},
+        {"categoria_n3": "Higiene y cuidado", "cap": 1}
+      ]
+    }
+  ],
+  "Higiene y cuidado": [
+    {
+      "nombre": "Cuidado Básico (Diario)",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Compresa y salva slip", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Limpieza",
+      "slots": [
+        {"categoria_n3": "Gel y jabón de manos", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Bebe/Infantil",
+      "slots": [
+        {"categoria_n3": "Pañal", "cap": 1},
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Biberón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado de Piel",
+      "slots": [
+        {"categoria_n3": "Aceite corporal", "cap": 1},
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Primeros Auxilios",
+      "slots": [
+        {"categoria_n3": "Botiquín", "cap": 1},
+        {"categoria_n3": "Tiritas", "cap": 1}
+      ]
+    }
+  ],
+  "Higiene íntima": [
+    {
+      "nombre": "Complemento de Higiene (Menstruación)",
+      "slots": [
+        {"categoria_n3": "Compresa y salva slip", "cap": 1},
+        {"categoria_n3": "Tampones", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Limpieza Íntima",
+      "slots": [
+        {"categoria_n3": "Gel de baño", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ],
+      "puntuaciones_temporales": [
+        {"nombre_contiene": "Íntimo", "score": 5.0, "categoria_n3": "Gel de baño"}
+      ]
+    },
+    {
+      "nombre": "Cuidado con Preservativos",
+      "slots": [
+        {"categoria_n3": "Preservativos", "cap": 1},
+        {"categoria_n3": "Lubricante", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene y Bienestar",
+      "slots": [
+        {"categoria_n3": "Cuidado corporal", "cap": 1},
+        {"categoria_n3": "Fitoterapia", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene Post-Parto",
+      "slots": [
+        {"categoria_n3": "Braguita y otros", "cap": 1},
+        {"categoria_n3": "Compresa y salva slip", "cap": 1}
+      ]
+    }
+  ],
+  "Huevos": [
+    {
+      "nombre": "Uso Desayuno/Tortilla (Salado)",
+      "slots": [
+        {"categoria_n3": "Bacón", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Pan de molde", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Repostería)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Tortilla (Verdura)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado (Frito)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Rebozado)",
+      "slots": [
+        {"categoria_n3": "Pan rallado", "cap": 1},
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Carne", "cap": 1}
+      ]
+    }
+  ],
+  "Insecticida y ambientador": [
+    {
+      "nombre": "Control de Plagas (Interior)",
+      "slots": [
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1},
+        {"categoria_n3": "Ambientador spray", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Ambientación (Velas)",
+      "slots": [
+        {"categoria_n3": "Velas", "cap": 1},
+        {"categoria_n3": "Ambientador decorativo y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza y Desinfección",
+      "slots": [
+        {"categoria_n3": "Limpiahogar", "cap": 1},
+        {"categoria_n3": "Limpieza baño y wc", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Ropa",
+      "slots": [
+        {"categoria_n3": "Antihumedad y antimoho", "cap": 1},
+        {"categoria_n3": "Suavizante", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Ambientación Coche",
+      "slots": [
+        {"categoria_n3": "Ambientador coche", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ]
+    }
+  ],
+  "Isotónico y energético": [
+    {
+      "nombre": "Acompañamiento Deporte (Antes/Durante)",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Barritas de cereales", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Deporte (Post-esfuerzo)",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Estudiar/Trabajar",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Chicles y caramelos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso con Comida",
+      "slots": [
+        {"categoria_n3": "Snacks", "cap": 1},
+        {"categoria_n3": "Sándwich", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Post-Fiesta",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Cereales", "cap": 1}
+      ]
+    }
+  ],
+  "Jamón serrano": [
+    {
+      "nombre": "Aperitivo/Tapas (Clásico)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo",
+      "slots": [
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Queso tierno", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Plato Principal)",
+      "slots": [
+        {"categoria_n3": "Melón", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Lentejas y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Tabla de Queso y Embutido",
+      "slots": [
+        {"categoria_n3": "Queso curado", "cap": 1},
+        {"categoria_n3": "Embutido curado", "cap": 1},
+        {"categoria_n3": "Vino blanco", "cap": 1}
+      ]
+    }
+  ],
+  "Labios": [
+    {
+      "nombre": "Rutina de Maquillaje (Color)",
+      "slots": [
+        {"categoria_n3": "Lápiz de labios", "cap": 1},
+        {"categoria_n3": "Pintalabios mate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Maquillaje (Brillo)",
+      "slots": [
+        {"categoria_n3": "Bálsamo labial", "cap": 1},
+        {"categoria_n3": "Pintalabios brillo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Maquillaje (Facial)",
+      "slots": [
+        {"categoria_n3": "Colorete y polvos", "cap": 1},
+        {"categoria_n3": "Bases de maquillaje y corrector", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina de Cuidado Facial",
+      "slots": [
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1},
+        {"categoria_n3": "Sérum y ampollas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Manos y Pies",
+      "slots": [
+        {"categoria_n3": "Crema de manos", "cap": 1},
+        {"categoria_n3": "Manicura y pedicura", "cap": 1}
+      ]
+    }
+  ],
+  "Leche y bebidas vegetales": [
+    {
+      "nombre": "Uso Desayuno (Cereales)",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre/Merienda",
+      "slots": [
+        {"categoria_n3": "Cacao soluble", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Repostería)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsas y Cremas)",
+      "slots": [
+        {"categoria_n3": "Salsas de cocina", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento (Café)",
+      "slots": [
+        {"categoria_n3": "Café cápsula", "cap": 1},
+        {"categoria_n3": "Café molido", "cap": 1}
+      ]
+    }
+  ],
+  "Lechuga y ensalada preparada": [
+    {
+      "nombre": "Aliño y Complemento (Básico)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Vinagre y otros", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Topping)",
+      "slots": [
+        {"categoria_n3": "Rosquilletas", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Queso)",
+      "slots": [
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Queso en porciones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Proteína)",
+      "slots": [
+        {"categoria_n3": "Pollo", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Hamburguesas y picadas", "cap": 1}
+      ]
+    }
+  ],
+  "Lejía y líquidos fuertes": [
+    {
+      "nombre": "Uso Limpieza (Suelos)",
+      "slots": [
+        {"categoria_n3": "Guantes", "cap": 1},
+        {"categoria_n3": "Limpiahogar y friegasuelos", "cap": 1},
+        {"categoria_n3": "Bayeta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza (Baño/WC)",
+      "slots": [
+        {"categoria_n3": "Limpieza baño y wc", "cap": 1},
+        {"categoria_n3": "Cepillo de dientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ropa",
+      "slots": [
+        {"categoria_n3": "Quitamanchas", "cap": 1},
+        {"categoria_n3": "Detergente y suavizante ropa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desinfección",
+      "slots": [
+        {"categoria_n3": "Alcohol y acetona", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Fontanería",
+      "slots": [
+        {"categoria_n3": "Desatascador", "cap": 1},
+        {"categoria_n3": "Amoníaco y salfumán", "cap": 1}
+      ]
+    }
+  ],
+  "Limpieza vajilla": [
+    {
+      "nombre": "Uso Lavavajillas (Máquina)",
+      "slots": [
+        {"categoria_n3": "Limpiavajilla a máquina", "cap": 1},
+        {"categoria_n3": "Activador y antical lavadora", "cap": 1},
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Fregado a Mano (Completo)",
+      "slots": [
+        {"categoria_n3": "Estropajo", "cap": 1},
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1},
+        {"categoria_n3": "Guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Secado y Limpieza",
+      "slots": [
+        {"categoria_n3": "Bayeta", "cap": 1},
+        {"categoria_n3": "Rollo cocina", "cap": 1},
+        {"categoria_n3": "Secado y escurrido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Complemento Limpieza Cocina",
+      "slots": [
+        {"categoria_n3": "Limpieza cocina", "cap": 1},
+        {"categoria_n3": "Limpiahogar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Conservación de Alimentos",
+      "slots": [
+        {"categoria_n3": "Menaje y conservación de alimentos", "cap": 1},
+        {"categoria_n3": "Bolsas de basura", "cap": 1}
+      ]
+    }
+  ],
+  "Chopped y mortadela": [
+    {
+      "nombre": "Uso Bocadillo (Básico)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo (Verdura)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Pimiento y cebolla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado (Frito)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Tapas",
+      "slots": [
+        {"categoria_n3": "Aceitunas verdes", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1}
+      ]
+    }
+  ],
+  "Legumbres": [
+    {
+      "nombre": "Uso Cocina (Guiso Tradicional)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Embutido curado", "cap": 1},
+        {"categoria_n3": "Carne fresca", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Vegetariano)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Sopa/Crema)",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Panceta", "cap": 1},
+        {"categoria_n3": "Picatostes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Snack",
+      "slots": [
+        {"categoria_n3": "Frutos secos y fruta desecada", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    }
+  ],
+  "Licores": [
+    {
+      "nombre": "Combinados (Básico)",
+      "slots": [
+        {"categoria_n3": "Refresco de cola", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Combinados (Tónica)",
+      "slots": [
+        {"categoria_n3": "Tónica", "cap": 1},
+        {"categoria_n3": "Naranja y mandarina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Café/Postre",
+      "slots": [
+        {"categoria_n3": "Café cápsula y monodosis", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Combinados (Zumo)",
+      "slots": [
+        {"categoria_n3": "Jugo", "cap": 1},
+        {"categoria_n3": "Fruta variada", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Bollería envasada", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    }
+  ],
+  "Limpiacristales": [
+    {
+      "nombre": "Limpieza (Complemento)",
+      "slots": [
+        {"categoria_n3": "Bayeta", "cap": 1},
+        {"categoria_n3": "Limpieza muebles y multiusos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Toallitas)",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Rollo cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Espejos/Cristales)",
+      "slots": [
+        {"categoria_n3": "Estropajo, bayeta y guantes", "cap": 1},
+        {"categoria_n3": "Papel y bolsas de conservación", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Hogar General)",
+      "slots": [
+        {"categoria_n3": "Limpiahogar y friegasuelos", "cap": 1},
+        {"categoria_n3": "Guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Exterior)",
+      "slots": [
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1},
+        {"categoria_n3": "Amoníaco y salfumán", "cap": 1}
+      ]
+    }
+  ],
+  "Limpiahogar y friegasuelos": [
+    {
+      "nombre": "Limpieza Básico (Suelos)",
+      "slots": [
+        {"categoria_n3": "Fregonas, escobas y mopas", "cap": 1},
+        {"categoria_n3": "Lejía y líquidos fuertes", "cap": 1, "opcional": true},
+        {"categoria_n3": "Guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza Baño",
+      "slots": [
+        {"categoria_n3": "Limpieza baño y wc", "cap": 1},
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza Cocina",
+      "slots": [
+        {"categoria_n3": "Limpieza cocina", "cap": 1},
+        {"categoria_n3": "Estropajo, bayeta y guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza Muebles/Multiusos",
+      "slots": [
+        {"categoria_n3": "Limpieza muebles y multiusos", "cap": 1},
+        {"categoria_n3": "Bayeta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza Desinfección",
+      "slots": [
+        {"categoria_n3": "Alcohol y acetona", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    }
+  ],
+  "Limpieza baño y WC": [
+    {
+      "nombre": "Limpieza Básico (WC)",
+      "slots": [
+        {"categoria_n3": "Estropajo y bayeta", "cap": 1},
+        {"categoria_n3": "Guantes", "cap": 1},
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Desinfección)",
+      "slots": [
+        {"categoria_n3": "Lejía y líquidos fuertes", "cap": 1},
+        {"categoria_n3": "Desatascador", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Toallitas)",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Papel higiénico y celulosa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Complemento)",
+      "slots": [
+        {"categoria_n3": "Limpiahogar y friegasuelos", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Prevención (Olores)",
+      "slots": [
+        {"categoria_n3": "Ambientador spray", "cap": 1},
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1}
+      ]
+    }
+  ],
+  "Limpieza cocina": [
+    {
+      "nombre": "Limpieza Básico (Superficies)",
+      "slots": [
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1},
+        {"categoria_n3": "Bayeta", "cap": 1},
+        {"categoria_n3": "Rollo cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Grifo y Metales)",
+      "slots": [
+        {"categoria_n3": "Limpiacristales", "cap": 1},
+        {"categoria_n3": "Limpieza muebles y multiusos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Horno/Grill)",
+      "slots": [
+        {"categoria_n3": "Estropajo", "cap": 1},
+        {"categoria_n3": "Amoníaco y salfumán", "cap": 1},
+        {"categoria_n3": "Guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Desinfección)",
+      "slots": [
+        {"categoria_n3": "Lejía y líquidos fuertes", "cap": 1},
+        {"categoria_n3": "Alcohol y acetona", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Residuos)",
+      "slots": [
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1}
+      ]
+    }
+  ],
+  "Limpieza muebles y multiusos": [
+    {
+      "nombre": "Limpieza (Básico)",
+      "slots": [
+        {"categoria_n3": "Bayeta", "cap": 1},
+        {"categoria_n3": "Limpiacristales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Polvo y Madera)",
+      "slots": [
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1},
+        {"categoria_n3": "Ambientador decorativo y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (General)",
+      "slots": [
+        {"categoria_n3": "Limpiahogar y friegasuelos", "cap": 1},
+        {"categoria_n3": "Rollo cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Tapicería/Tejido)",
+      "slots": [
+        {"categoria_n3": "Quitamanchas", "cap": 1},
+        {"categoria_n3": "Cepillo y pasta de dientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Limpieza (Tecnología)",
+      "slots": [
+        {"categoria_n3": "Toallitas", "cap": 1},
+        {"categoria_n3": "Alcohol y acetona", "cap": 1}
+      ]
+    }
+  ],
+  "Listo para Comer": [
+    {
+      "nombre": "Acompañamiento (Básico)",
+      "slots": [
+        {"categoria_n3": "Bebidas frías", "cap": 1},
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Ensalada preparada", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Postre)",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Bebida Alcohólica)",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Salsa)",
+      "slots": [
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Otras salsas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Snack)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Rosquilletas", "cap": 1}
+      ]
+    }
+  ],
+  "Manicura y pedicura": [
+    {
+      "nombre": "Cuidado (Color)",
+      "slots": [
+        {"categoria_n3": "Laca de uñas", "cap": 1},
+        {"categoria_n3": "Cuidado de uñas y complementos", "cap": 1},
+        {"categoria_n3": "Quitaesmalte", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Hidratación)",
+      "slots": [
+        {"categoria_n3": "Crema de manos", "cap": 1},
+        {"categoria_n3": "Aceite corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Complementos)",
+      "slots": [
+        {"categoria_n3": "Lima de uñas", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Depilación)",
+      "slots": [
+        {"categoria_n3": "Depilación", "cap": 1},
+        {"categoria_n3": "Bandas, cera y crema", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Facial)",
+      "slots": [
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    }
+  ],
+  "Mantequilla y margarina": [
+    {
+      "nombre": "Uso Desayuno (Tostada)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Bollería)",
+      "slots": [
+        {"categoria_n3": "Bollería de horno", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Repostería)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Especias", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Pasta y fideos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Salado (Aperitivo)",
+      "slots": [
+        {"categoria_n3": "Pan tostado y rallado", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    }
+  ],
+  "Marisco": [
+    {
+      "nombre": "Uso Receta (Paella/Fideuá)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Plancha/Hervido)",
+      "slots": [
+        {"categoria_n3": "Vino blanco", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Salsas de untar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Ensalada/Cóctel)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Aguacate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Sopa/Crema)",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Caldo en pastillas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Tapas",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    }
+  ],
+  "Mayonesa, ketchup y mostaza": [
+    {
+      "nombre": "Uso Platos (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas", "cap": 1},
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Sándwich", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Platos (Embutido)",
+      "slots": [
+        {"categoria_n3": "Salchichas", "cap": 1},
+        {"categoria_n3": "Pan de hamburguesa y wrap", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pescado",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada/Verdura",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Snack",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1}
+      ]
+    }
+  ],
+  "Melocotón y piña": [
+    {
+      "nombre": "Uso Postre (Básico)",
+      "slots": [
+        {"categoria_n3": "Yogures de sabores", "cap": 1},
+        {"categoria_n3": "Nata", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Fresco)",
+      "slots": [
+        {"categoria_n3": "Helados y sorbetes", "cap": 1},
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebida",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Carne)",
+      "slots": [
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Salsas orientales", "cap": 1}
+      ]
+    }
+  ],
+  "Menaje y conservación de alimentos": [
+    {
+      "nombre": "Uso Cocina (Almacenamiento)",
+      "slots": [
+        {"categoria_n3": "Papel y bolsas de conservación", "cap": 1},
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Fiambrera y otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Preparación)",
+      "slots": [
+        {"categoria_n3": "Utensilios cocina", "cap": 1},
+        {"categoria_n3": "Rollo cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Almuerzo (Fuera de casa)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Botella de agua", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza",
+      "slots": [
+        {"categoria_n3": "Limpiavajilla a mano", "cap": 1},
+        {"categoria_n3": "Estropajo, bayeta y guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Conservación",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    }
+  ],
+  "Mermelada y miel": [
+    {
+      "nombre": "Uso Desayuno (Básico)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Lácteo)",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Postre",
+      "slots": [
+        {"categoria_n3": "Queso untable", "cap": 1},
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Glaseado)",
+      "slots": [
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Salsas de cocina", "cap": 1}
+      ]
+    }
+  ],
+  "Naranja": [
+    {
+      "nombre": "Uso Zumo (Natural)",
+      "slots": [
+        {"categoria_n3": "Azúcar y edulcorante", "cap": 1, "opcional": true},
+        {"categoria_n3": "Agua sin gas", "cap": 1, "opcional": true},
+        {"categoria_n3": "Hielo", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Postre/Merienda",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Carne)",
+      "slots": [
+        {"categoria_n3": "Carne fresca", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebida (Combinado)",
+      "slots": [
+        {"categoria_n3": "Ron", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    }
+  ],
+  "Ojos": [
+    {
+      "nombre": "Rutina Maquillaje (Básico)",
+      "slots": [
+        {"categoria_n3": "Máscara de pestañas", "cap": 1},
+        {"categoria_n3": "Delineador de ojos", "cap": 1},
+        {"categoria_n3": "Sombra de ojos", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Rutina (Desmaquillado y Cuidado)",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Sérum y ampollas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Salud Visual)",
+      "slots": [
+        {"categoria_n3": "Lentillas", "cap": 1},
+        {"categoria_n3": "Gafas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Accesorios Maquillaje",
+      "slots": [
+        {"categoria_n3": "Pinceles y brochas", "cap": 1},
+        {"categoria_n3": "Esponjas de maquillaje", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Protección Solar",
+      "slots": [
+        {"categoria_n3": "Protector solar y aftersun", "cap": 1},
+        {"categoria_n3": "Gafas", "cap": 1}
+      ]
+    }
+  ],
+  "Otras salsas": [
+    {
+      "nombre": "Uso Plato (Pasta)",
+      "slots": [
+        {"categoria_n3": "Pasta y fideos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato (Arroz)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato (Carne/Pescado)",
+      "slots": [
+        {"categoria_n3": "Carne fresca", "cap": 1},
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Patatas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Tostadas/Bocadillo",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1}
+      ]
+    }
+  ],
+  "Otros": [
+    {
+      "nombre": "Complemento Básico (Alimentación)",
+      "slots": [
+        {"categoria_n3": "Otros", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Complemento Básico (Hogar)",
+      "slots": [
+        {"categoria_n3": "Pilas y bolsas de basura", "cap": 1},
+        {"categoria_n3": "Arreglos", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Mascota",
+      "slots": [
+        {"categoria_n3": "Perro", "cap": 1},
+        {"categoria_n3": "Gato", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Oficina/Escolar",
+      "slots": [
+        {"categoria_n3": "Papelería", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Viaje",
+      "slots": [
+        {"categoria_n3": "Maletas", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    }
+  ],
+  "Pan de horno": [
+    {
+      "nombre": "Uso Básico (Tostada)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo (Embutido)",
+      "slots": [
+        {"categoria_n3": "Embutido", "cap": 1},
+        {"categoria_n3": "Queso tierno", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento Comida",
+      "slots": [
+        {"categoria_n3": "Platos preparados calientes", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Repostería",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno/Merienda",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    }
+  ],
+  "Pan de molde y otras especialidades": [
+    {
+      "nombre": "Uso Sándwich (Frío)",
+      "slots": [
+        {"categoria_n3": "Jamón cocido", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Mayonesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Sándwich (Caliente)",
+      "slots": [
+        {"categoria_n3": "Bacón", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Paté", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Dulce)",
+      "slots": [
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Torrijas)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Aceite de girasol", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Tostada Salada",
+      "slots": [
+        {"categoria_n3": "Atún", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Pan tostado y rallado": [
+    {
+      "nombre": "Uso Desayuno/Merienda",
+      "slots": [
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Paté y sobrasada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Rebozado)",
+      "slots": [
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Albóndigas/Croquetas)",
+      "slots": [
+        {"categoria_n3": "Carne picada", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Snack",
+      "slots": [
+        {"categoria_n3": "Queso untable y fresco", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Sopas/Ensaladas",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Ensalada preparada", "cap": 1}
+      ]
+    }
+  ],
+  "Papel higiénico y celulosa": [
+    {
+      "nombre": "Uso Básico (Higiene)",
+      "slots": [
+        {"categoria_n3": "Toallitas y gel", "cap": 1},
+        {"categoria_n3": "Limpieza baño y WC", "cap": 1},
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza Cocina",
+      "slots": [
+        {"categoria_n3": "Rollo cocina", "cap": 1},
+        {"categoria_n3": "Limpieza cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza Hogar",
+      "slots": [
+        {"categoria_n3": "Limpiacristales", "cap": 1},
+        {"categoria_n3": "Limpieza muebles y multiusos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Higiene (Pañuelo)",
+      "slots": [
+        {"categoria_n3": "Kleenex y toallitas", "cap": 1},
+        {"categoria_n3": "Aseo y cuidado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bebé",
+      "slots": [
+        {"categoria_n3": "Pañal", "cap": 1},
+        {"categoria_n3": "Toallitas", "cap": 1}
+      ]
+    }
+  ],
+  "Parafarmacia": [
+    {
+      "nombre": "Cuidado Básico (Higiene Femenina)",
+      "slots": [
+        {"categoria_n3": "Compresa y salva slip", "cap": 1},
+        {"categoria_n3": "Botiquín", "cap": 1},
+        {"categoria_n3": "Tampones", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Cuidado Básico (Cuidado Corporal)",
+      "slots": [
+        {"categoria_n3": "Crema corporal", "cap": 1},
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Infantil",
+      "slots": [
+        {"categoria_n3": "Alimentación infantil", "cap": 1},
+        {"categoria_n3": "Biberón y chupete", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Protección Solar",
+      "slots": [
+        {"categoria_n3": "Protector solar y aftersun", "cap": 1},
+        {"categoria_n3": "Cuidado labial", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Primeros Auxilios",
+      "slots": [
+        {"categoria_n3": "Tiritas", "cap": 1},
+        {"categoria_n3": "Alcohol y acetona", "cap": 1}
+      ]
+    }
+  ],
+  "Patatas fritas y snacks": [
+    {
+      "nombre": "Acompañamiento (Bebida Alcohólica)",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Vino blanco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Refresco)",
+      "slots": [
+        {"categoria_n3": "Cola clásica", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo (Complemento)",
+      "slots": [
+        {"categoria_n3": "Aceitunas verdes", "cap": 1},
+        {"categoria_n3": "Otras salsas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Salchichas", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada/Sopa",
+      "slots": [
+        {"categoria_n3": "Ensalada preparada", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    }
+  ],
+  "Paté y sobrasada": [
+    {
+      "nombre": "Uso Pan (Tostada)",
+      "slots": [
+        {"categoria_n3": "Pan tostado y rallado", "cap": 1},
+        {"categoria_n3": "Mermelada y miel", "cap": 1, "opcional": true},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pan (Bocadillo)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Queso untable y fresco", "cap": 1},
+        {"categoria_n3": "Pepinillos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Relleno)",
+      "slots": [
+        {"categoria_n3": "Carne", "cap": 1},
+        {"categoria_n3": "Empanados y elaborados", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Nata para cocinar", "cap": 1},
+        {"categoria_n3": "Pasta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo",
+      "slots": [
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1},
+        {"categoria_n3": "Cerveza lata", "cap": 1}
+      ]
+    }
+  ],
+  "Perfume y colonia": [
+    {
+      "nombre": "Rutina (Higiene Básica)",
+      "slots": [
+        {"categoria_n3": "Desodorante spray", "cap": 1},
+        {"categoria_n3": "Gel de baño", "cap": 1},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina (Afeitado Hombre)",
+      "slots": [
+        {"categoria_n3": "After shave", "cap": 1},
+        {"categoria_n3": "Afeitado y cuidado para hombre", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina (Higiene Íntima)",
+      "slots": [
+        {"categoria_n3": "Higiene íntima", "cap": 1},
+        {"categoria_n3": "Higiene y cuidado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Facial",
+      "slots": [
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1},
+        {"categoria_n3": "Maquillaje", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado Capilar",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Acondicionador y mascarilla", "cap": 1}
+      ]
+    }
+  ],
+  "Perro": [
+    {
+      "nombre": "Alimentación (Completa)",
+      "slots": [
+        {"categoria_n3": "Alimentación seca", "cap": 1},
+        {"categoria_n3": "Alimentación húmeda", "cap": 1},
+        {"categoria_n3": "Snack y galletas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Higiene)",
+      "slots": [
+        {"categoria_n3": "Champú", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Cuidado (Paseo)",
+      "slots": [
+        {"categoria_n3": "Collar y correa", "cap": 1},
+        {"categoria_n3": "Bolsas de basura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Salud y Accesorios",
+      "slots": [
+        {"categoria_n3": "Fitoterapia", "cap": 1},
+        {"categoria_n3": "Juguetes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Hogar",
+      "slots": [
+        {"categoria_n3": "Limpieza hogar", "cap": 1},
+        {"categoria_n3": "Cama y mantas", "cap": 1}
+      ]
+    }
+  ],
+  "Pescado": [
+    {
+      "nombre": "Uso Receta (Guarnición/Aliño)",
+      "slots": [
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Vino blanco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Receta (Frito/Rebozado)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Pan rallado", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Sopa/Crema)",
+      "slots": [
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Marisco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato Combinado (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Arroz)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    }
+  ],
+  "Pescado fresco": [
+    {
+      "nombre": "Uso Cocina (Horno)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Patata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Salsas de untar", "cap": 1},
+        {"categoria_n3": "Vino blanco", "cap": 1},
+        {"categoria_n3": "Perejil y eneldo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Plancha)",
+      "slots": [
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Crudo/Sushi)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Salsas orientales", "cap": 1},
+        {"categoria_n3": "Algas marinas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Sopa)",
+      "slots": [
+        {"categoria_n3": "Marisco", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    }
+  ],
+  "Picos, rosquilletas y picatostes": [
+    {
+      "nombre": "Acompañamiento (Embutido/Queso)",
+      "slots": [
+        {"categoria_n3": "Embutido curado", "cap": 1},
+        {"categoria_n3": "Queso tierno", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Bebida)",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Refresco de cola", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Sopa/Crema)",
+      "slots": [
+        {"categoria_n3": "Sopa", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Aperitivo Untable)",
+      "slots": [
+        {"categoria_n3": "Paté y sobrasada", "cap": 1},
+        {"categoria_n3": "Queso untable y fresco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    }
+  ],
+  "Pilas y bolsas de basura": [
+    {
+      "nombre": "Uso Hogar (Básico)",
+      "slots": [
+        {"categoria_n3": "Bolsas de conservación", "cap": 1},
+        {"categoria_n3": "Otros utensilios de limpieza", "cap": 1},
+        {"categoria_n3": "Linterna y bombilla", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Hogar (Limpieza)",
+      "slots": [
+        {"categoria_n3": "Absorbeolores y antihumedad", "cap": 1},
+        {"categoria_n3": "Limpieza cocina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Tecnología",
+      "slots": [
+        {"categoria_n3": "Otros", "cap": 1},
+        {"categoria_n3": "Cargador y cable", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina",
+      "slots": [
+        {"categoria_n3": "Papel de aluminio", "cap": 1},
+        {"categoria_n3": "Menaje y conservación", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Mascota",
+      "slots": [
+        {"categoria_n3": "Perro", "cap": 1},
+        {"categoria_n3": "Gato", "cap": 1}
+      ]
+    }
+  ],
+  "Pinceles y brochas": [
+    {
+      "nombre": "Uso Maquillaje (Base)",
+      "slots": [
+        {"categoria_n3": "Base de maquillaje y corrector", "cap": 1},
+        {"categoria_n3": "Polvos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Maquillaje (Ojos/Labios)",
+      "slots": [
+        {"categoria_n3": "Sombra de ojos", "cap": 1},
+        {"categoria_n3": "Barra de labios", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Maquillaje (Colorete)",
+      "slots": [
+        {"categoria_n3": "Colorete y polvos", "cap": 1},
+        {"categoria_n3": "Iluminador", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza (Accesorios)",
+      "slots": [
+        {"categoria_n3": "Limpieza de cara", "cap": 1},
+        {"categoria_n3": "Toallitas desmaquillantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Complemento (Cuidado)",
+      "slots": [
+        {"categoria_n3": "Crema de cara", "cap": 1},
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1}
+      ]
+    }
+  ],
+  "Pizzas": [
+    {
+      "nombre": "Guarnición y Bebida (Básico)",
+      "slots": [
+        {"categoria_n3": "Refresco de cola", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1, "opcional": true},
+        {"categoria_n3": "Cerveza lata", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Guarnición (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Guarnición (Salsas)",
+      "slots": [
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Helados y sorbetes", "cap": 1},
+        {"categoria_n3": "Tarrinas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Cerveza botella y botellín", "cap": 1}
+      ]
+    }
+  ],
+  "Platos preparados calientes": [
+    {
+      "nombre": "Acompañamiento (Básico)",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Bebidas frías", "cap": 1},
+        {"categoria_n3": "Vino tinto", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Postre)",
+      "slots": [
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Lechuga y ensalada preparada", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Snack)",
+      "slots": [
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1},
+        {"categoria_n3": "Cerveza", "cap": 1}
+      ]
+    }
+  ],
+  "Platos preparados fríos": [
+    {
+      "nombre": "Acompañamiento (Básico)",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Barra de pan", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Bebida)",
+      "slots": [
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1},
+        {"categoria_n3": "Cerveza sin alcohol", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Aderezo)",
+      "slots": [
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Lácteo)",
+      "slots": [
+        {"categoria_n3": "Yogures naturales", "cap": 1},
+        {"categoria_n3": "Postres de soja", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Picnic",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    }
+  ],
+  "Postres de soja": [
+    {
+      "nombre": "Uso Postre (Fruta)",
+      "slots": [
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1},
+        {"categoria_n3": "Cereales y granolas", "cap": 1, "opcional": true},
+        {"categoria_n3": "Mermelada y miel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno/Merienda",
+      "slots": [
+        {"categoria_n3": "Leche y bebidas vegetales", "cap": 1},
+        {"categoria_n3": "Frutos secos y fruta desecada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Dulce)",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Batido/Smoothie",
+      "slots": [
+        {"categoria_n3": "Fruta congelada", "cap": 1},
+        {"categoria_n3": "Azúcar y edulcorante", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Repostería)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Levadura", "cap": 1}
+      ]
+    }
+  ],
+  "Protector solar y aftersun": [
+    {
+      "nombre": "Rutina (Protección)",
+      "slots": [
+        {"categoria_n3": "Aceite y crema", "cap": 1},
+        {"categoria_n3": "Gafas de sol", "cap": 1, "opcional": true},
+        {"categoria_n3": "Crema corporal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina (Labios/Cuidado)",
+      "slots": [
+        {"categoria_n3": "Cuidado labial", "cap": 1},
+        {"categoria_n3": "Cuidado e higiene facial", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina (Post-Solar)",
+      "slots": [
+        {"categoria_n3": "Gel de baño", "cap": 1},
+        {"categoria_n3": "Aloe vera", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Rutina (Infantil)",
+      "slots": [
+        {"categoria_n3": "Alimentación infantil", "cap": 1},
+        {"categoria_n3": "Pañal y toallitas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Accesorios Playa",
+      "slots": [
+        {"categoria_n3": "Accesorios", "cap": 1},
+        {"categoria_n3": "Toalla", "cap": 1}
+      ]
+    }
+  ],
+  "Queso curado, semicurado y tierno": [
+    {
+      "nombre": "Aperitivo/Tapas (Vino)",
+      "slots": [
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1},
+        {"categoria_n3": "Mermelada y miel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo",
+      "slots": [
+        {"categoria_n3": "Barra de pan", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Plato)",
+      "slots": [
+        {"categoria_n3": "Pasta", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo/Tapas (Cerveza)",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    }
+  ],
+  "Queso lonchas, rallado y en porciones": [
+    {
+      "nombre": "Uso Cocina (Sándwich/Tosta)",
+      "slots": [
+        {"categoria_n3": "Pan de molde y otras especialidades", "cap": 1},
+        {"categoria_n3": "Jamón cocido", "cap": 1},
+        {"categoria_n3": "Mantequilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Pasta/Pizza)",
+      "slots": [
+        {"categoria_n3": "Pasta y fideos", "cap": 1},
+        {"categoria_n3": "Pizzas", "cap": 1},
+        {"categoria_n3": "Salsas para pasta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Gratinar)",
+      "slots": [
+        {"categoria_n3": "Verdura congelada", "cap": 1},
+        {"categoria_n3": "Lasaña y canelones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Snack",
+      "slots": [
+        {"categoria_n3": "Rosquilletas", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Ensalada preparada", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1}
+      ]
+    }
+  ],
+  "Queso untable y fresco": [
+    {
+      "nombre": "Uso Desayuno/Merienda (Dulce)",
+      "slots": [
+        {"categoria_n3": "Pan tostado", "cap": 1},
+        {"categoria_n3": "Mermelada y miel", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo (Untable)",
+      "slots": [
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1},
+        {"categoria_n3": "Salmón ahumado", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno/Merienda (Salado)",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1},
+        {"categoria_n3": "Pavo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Postre)",
+      "slots": [
+        {"categoria_n3": "Azúcar", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga", "cap": 1},
+        {"categoria_n3": "Nueces", "cap": 1}
+      ]
+    }
+  ],
+  "Rebozados": [
+    {
+      "nombre": "Guarnición (Básico)",
+      "slots": [
+        {"categoria_n3": "Patata frita", "cap": 1},
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Verdura", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Guarnición (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Lechuga y ensalada preparada", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Bocadillo/Plato",
+      "slots": [
+        {"categoria_n3": "Pan de hamburguesa y wrap", "cap": 1},
+        {"categoria_n3": "Otras salsas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Refresco de cola", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa Casera)",
+      "slots": [
+        {"categoria_n3": "Tomate frito", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    }
+  ],
+  "Refresco de cola": [
+    {
+      "nombre": "Acompañamiento (Snack)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Combinados (Alcohol)",
+      "slots": [
+        {"categoria_n3": "Ron", "cap": 1, "opcional": true},
+        {"categoria_n3": "Whisky", "cap": 1, "opcional": true},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Comida Rápida)",
+      "slots": [
+        {"categoria_n3": "Pizzas", "cap": 1},
+        {"categoria_n3": "Hamburguesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (General)",
+      "slots": [
+        {"categoria_n3": "Platos preparados calientes", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Combinado (Simple)",
+      "slots": [
+        {"categoria_n3": "Limón", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    }
+  ],
+  "Refresco de naranja y de limón": [
+    {
+      "nombre": "Acompañamiento (Snack)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Chicles y caramelos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Combinados (Bebida Alcohólica)",
+      "slots": [
+        {"categoria_n3": "Tinto de verano y sangría", "cap": 1, "opcional": true},
+        {"categoria_n3": "Ginebra", "cap": 1, "opcional": true},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Comida)",
+      "slots": [
+        {"categoria_n3": "Embutido", "cap": 1},
+        {"categoria_n3": "Pan de horno", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno/Merienda",
+      "slots": [
+        {"categoria_n3": "Galletas desayuno", "cap": 1},
+        {"categoria_n3": "Bollería envasada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Combinado (Natural)",
+      "slots": [
+        {"categoria_n3": "Naranja y mandarina", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ]
+    }
+  ],
+  "Refresco de té y sin gas": [
+    {
+      "nombre": "Acompañamiento (Merienda)",
+      "slots": [
+        {"categoria_n3": "Frutos secos y fruta desecada", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1},
+        {"categoria_n3": "Barritas de cereales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Plato Frío)",
+      "slots": [
+        {"categoria_n3": "Platos preparados fríos", "cap": 1},
+        {"categoria_n3": "Ensalada preparada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno",
+      "slots": [
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Mermelada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Deporte",
+      "slots": [
+        {"categoria_n3": "Agua sin gas", "cap": 1},
+        {"categoria_n3": "Bebidas isotónicas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1}
+      ]
+    }
+  ],
+  "Salazones y ahumados": [
+    {
+      "nombre": "Aperitivo (Tostada y Aceite)",
+      "slots": [
+        {"categoria_n3": "Pan tostado y rallado", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Ensalada)",
+      "slots": [
+        {"categoria_n3": "Queso untable y fresco", "cap": 1},
+        {"categoria_n3": "Lechuga y ensalada preparada", "cap": 1},
+        {"categoria_n3": "Aguacate y kiwi", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Aperitivo (Maridaje)",
+      "slots": [
+        {"categoria_n3": "Vino blanco", "cap": 1},
+        {"categoria_n3": "Cerveza sin alcohol", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Pasta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Tostada (Untable)",
+      "slots": [
+        {"categoria_n3": "Mantequilla", "cap": 1},
+        {"categoria_n3": "Paté", "cap": 1}
+      ]
+    }
+  ],
+  "Sidra y cava": [
+    {
+      "nombre": "Aperitivo (Salado)",
+      "slots": [
+        {"categoria_n3": "Berberechos y almejas", "cap": 1},
+        {"categoria_n3": "Aceitunas verdes", "cap": 1},
+        {"categoria_n3": "Patatas fritas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Dulce)",
+      "slots": [
+        {"categoria_n3": "Bollería dulce y pasteles", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Turrones", "cap": 1},
+        {"categoria_n3": "Helados y sorbetes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cóctel",
+      "slots": [
+        {"categoria_n3": "Naranja", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Celebración",
+      "slots": [
+        {"categoria_n3": "Velas y decoración", "cap": 1},
+        {"categoria_n3": "Accesorios", "cap": 1}
+      ]
+    }
+  ],
+  "Sopa y caldo": [
+    {
+      "nombre": "Uso Cocina (Fideos/Arroz)",
+      "slots": [
+        {"categoria_n3": "Pasta y fideos", "cap": 1},
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Crema/Base)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Pollo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Complemento)",
+      "slots": [
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Jamón curado", "cap": 1, "opcional": true}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Arroz Caldoso)",
+      "slots": [
+        {"categoria_n3": "Marisco", "cap": 1},
+        {"categoria_n3": "Pescado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Básico",
+      "slots": [
+        {"categoria_n3": "Pan de horno", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Tartas y churros": [
+    {
+      "nombre": "Acompañamiento (Bebida Caliente)",
+      "slots": [
+        {"categoria_n3": "Chocolate a la taza", "cap": 1},
+        {"categoria_n3": "Café soluble y otras bebidas", "cap": 1},
+        {"categoria_n3": "Leche", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Complemento)",
+      "slots": [
+        {"categoria_n3": "Nata y cremas", "cap": 1},
+        {"categoria_n3": "Helados y sorbetes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Fruta)",
+      "slots": [
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Postres de soja", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Celebración",
+      "slots": [
+        {"categoria_n3": "Sidra y cava", "cap": 1},
+        {"categoria_n3": "Velas y decoración", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Infantil)",
+      "slots": [
+        {"categoria_n3": "Batidos", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1}
+      ]
+    }
+  ],
+  "Tinto de verano y sangría": [
+    {
+      "nombre": "Acompañamiento (Snack)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Aceitunas y encurtidos", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Comida)",
+      "slots": [
+        {"categoria_n3": "Embutido curado", "cap": 1},
+        {"categoria_n3": "Platos preparados calientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Combinado (Fruta)",
+      "slots": [
+        {"categoria_n3": "Fruta variada", "cap": 1},
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Terraza",
+      "slots": [
+        {"categoria_n3": "Cerveza lata", "cap": 1},
+        {"categoria_n3": "Bebidas frías", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Queso)",
+      "slots": [
+        {"categoria_n3": "Queso curado, semicurado y tierno", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1}
+      ]
+    }
+  ],
+  "Toallitas y pañales": [
+    {
+      "nombre": "Higiene Bebé (Básico)",
+      "slots": [
+        {"categoria_n3": "Aceite y crema", "cap": 1},
+        {"categoria_n3": "Aseo y cuidado", "cap": 1},
+        {"categoria_n3": "Biberón y chupete", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene Bebé (Comida)",
+      "slots": [
+        {"categoria_n3": "Alimentación infantil", "cap": 1},
+        {"categoria_n3": "Tarritos de fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento",
+      "slots": [
+        {"categoria_n3": "Papel higiénico y celulosa", "cap": 1},
+        {"categoria_n3": "Limpieza baño y WC", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Higiene Adulto",
+      "slots": [
+        {"categoria_n3": "Compresa y salva slip", "cap": 1},
+        {"categoria_n3": "Gel de baño", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Viaje",
+      "slots": [
+        {"categoria_n3": "Bolsas de basura", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    }
+  ],
+  "Tomate": [
+    {
+      "nombre": "Uso Básico (Tostada)",
+      "slots": [
+        {"categoria_n3": "Barra de pan y pan de horno", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Jamón curado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada (Básico)",
+      "slots": [
+        {"categoria_n3": "Lechuga y ensalada preparada", "cap": 1},
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Guarnición)",
+      "slots": [
+        {"categoria_n3": "Atún y otras conservas de pescado", "cap": 1},
+        {"categoria_n3": "Huevo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Sandwich/Bocadillo",
+      "slots": [
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Pavo y salchichón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa Base)",
+      "slots": [
+        {"categoria_n3": "Cebolla y ajo", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    }
+  ],
+  "Tomate y otros sabores": [
+    {
+      "nombre": "Uso Plato (Arroz/Pasta)",
+      "slots": [
+        {"categoria_n3": "Arroz", "cap": 1},
+        {"categoria_n3": "Pasta y fideos", "cap": 1},
+        {"categoria_n3": "Queso rallado", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato (Carne/Huevo)",
+      "slots": [
+        {"categoria_n3": "Carne fresca y congelada", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1},
+        {"categoria_n3": "Salchichas y patatas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Pizza/Tosta",
+      "slots": [
+        {"categoria_n3": "Base de pizza", "cap": 1},
+        {"categoria_n3": "Pan de molde", "cap": 1},
+        {"categoria_n3": "Atún", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Legumbres)",
+      "slots": [
+        {"categoria_n3": "Legumbres secas", "cap": 1},
+        {"categoria_n3": "Chorizo y salchichón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Base Guiso)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    }
+  ],
+  "Tortitas": [
+    {
+      "nombre": "Uso Desayuno (Dulce Clásico)",
+      "slots": [
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Nata y cremas", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Fruta y Lácteo)",
+      "slots": [
+        {"categoria_n3": "Fruta variada", "cap": 1},
+        {"categoria_n3": "Yogures naturales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Salado)",
+      "slots": [
+        {"categoria_n3": "Mantequilla y margarina", "cap": 1},
+        {"categoria_n3": "Jamón cocido", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Preparación)",
+      "slots": [
+        {"categoria_n3": "Harina", "cap": 1},
+        {"categoria_n3": "Huevos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento",
+      "slots": [
+        {"categoria_n3": "Leche", "cap": 1},
+        {"categoria_n3": "Café soluble", "cap": 1}
+      ]
+    }
+  ],
+  "Té e infusiones": [
+    {
+      "nombre": "Preparación (Básico)",
+      "slots": [
+        {"categoria_n3": "Azúcar y edulcorante", "cap": 1},
+        {"categoria_n3": "Leche y bebidas vegetales", "cap": 1},
+        {"categoria_n3": "Limón", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno/Merienda (Acompañamiento)",
+      "slots": [
+        {"categoria_n3": "Galletas y magdalenas", "cap": 1},
+        {"categoria_n3": "Bollería envasada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Preparación (Salud)",
+      "slots": [
+        {"categoria_n3": "Jengibre", "cap": 1},
+        {"categoria_n3": "Fitoterapia", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Frío",
+      "slots": [
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Noche",
+      "slots": [
+        {"categoria_n3": "Miel", "cap": 1},
+        {"categoria_n3": "Galletas", "cap": 1}
+      ]
+    }
+  ],
+  "Tónica y bitter": [
+    {
+      "nombre": "Uso Combinado (Ginebra)",
+      "slots": [
+        {"categoria_n3": "Ginebra", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Limón y lima", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Combinado (Otros Licores)",
+      "slots": [
+        {"categoria_n3": "Vodka", "cap": 1},
+        {"categoria_n3": "Ron", "cap": 1},
+        {"categoria_n3": "Azúcar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Combinado (Aperitivo)",
+      "slots": [
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Aceitunas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Solo",
+      "slots": [
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Naranja y mandarina", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Refresco",
+      "slots": [
+        {"categoria_n3": "Agua con gas", "cap": 1},
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ]
+    }
+  ],
+  "Utensilios de limpieza y calzado": [
+    {
+      "nombre": "Uso Limpieza Hogar (Suelos)",
+      "slots": [
+        {"categoria_n3": "Limpiahogar y friegasuelos", "cap": 1},
+        {"categoria_n3": "Cubo y escurridor", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza (Otros)",
+      "slots": [
+        {"categoria_n3": "Limpieza de calzado", "cap": 1},
+        {"categoria_n3": "Estropajo, bayeta y guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza (Baño/WC)",
+      "slots": [
+        {"categoria_n3": "Limpieza baño y WC", "cap": 1},
+        {"categoria_n3": "Lejía y líquidos fuertes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Limpieza (Cocina)",
+      "slots": [
+        {"categoria_n3": "Limpieza cocina", "cap": 1},
+        {"categoria_n3": "Limpieza vajilla", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento",
+      "slots": [
+        {"categoria_n3": "Ambientador", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    }
+  ],
+  "Vacuno": [
+    {
+      "nombre": "Uso Receta (Guiso/Estofado)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 2},
+        {"categoria_n3": "Hierbas aromáticas", "cap": 1},
+        {"categoria_n3": "Vino tinto de mesa", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Receta (Plancha/Horno)",
+      "slots": [
+        {"categoria_n3": "Patata", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Otras salsas", "cap": 1},
+        {"categoria_n3": "Nata para cocinar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Plato (Hamburguesa)",
+      "slots": [
+        {"categoria_n3": "Pan de hamburguesa", "cap": 1},
+        {"categoria_n3": "Queso lonchas", "cap": 1},
+        {"categoria_n3": "Tomate y lechuga", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento",
+      "slots": [
+        {"categoria_n3": "Vino tinto", "cap": 1},
+        {"categoria_n3": "Platos preparados calientes", "cap": 1}
+      ]
+    }
+  ],
+  "Velas y decoración": [
+    {
+      "nombre": "Hogar (Ambientación)",
+      "slots": [
+        {"categoria_n3": "Ambientador decorativo y otros", "cap": 1},
+        {"categoria_n3": "Ambientador eléctrico", "cap": 1},
+        {"categoria_n3": "Otros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Hogar (Limpieza)",
+      "slots": [
+        {"categoria_n3": "Limpieza muebles y multiusos", "cap": 1},
+        {"categoria_n3": "Estropajo, bayeta y guantes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina",
+      "slots": [
+        {"categoria_n3": "Menaje y conservación de alimentos", "cap": 1},
+        {"categoria_n3": "Papel y bolsas de conservación", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Celebración",
+      "slots": [
+        {"categoria_n3": "Sidra y cava", "cap": 1},
+        {"categoria_n3": "Tartas y churros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento",
+      "slots": [
+        {"categoria_n3": "Otros", "cap": 1},
+        {"categoria_n3": "Linterna y bombilla", "cap": 1}
+      ]
+    }
+  ],
+  "Verdura": [
+    {
+      "nombre": "Uso Básico (Plato Principal)",
+      "slots": [
+        {"categoria_n3": "Carne fresca y congelada", "cap": 1},
+        {"categoria_n3": "Pescado fresco y congelado", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Guiso/Sopa)",
+      "slots": [
+        {"categoria_n3": "Legumbres y arroz", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Ensalada",
+      "slots": [
+        {"categoria_n3": "Lechuga y ensalada preparada", "cap": 1},
+        {"categoria_n3": "Tomate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Plato Rápido)",
+      "slots": [
+        {"categoria_n3": "Huevo", "cap": 1},
+        {"categoria_n3": "Pasta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Aperitivo/Snack",
+      "slots": [
+        {"categoria_n3": "Mayonesa, ketchup y mostaza", "cap": 1},
+        {"categoria_n3": "Queso untable y fresco", "cap": 1}
+      ]
+    }
+  ],
+  "Vino blanco": [
+    {
+      "nombre": "Acompañamiento (Pescado/Marisco)",
+      "slots": [
+        {"categoria_n3": "Marisco", "cap": 1},
+        {"categoria_n3": "Pescado fresco y congelado", "cap": 1},
+        {"categoria_n3": "Salazones y ahumados", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Queso/Aperitivo)",
+      "slots": [
+        {"categoria_n3": "Queso tierno", "cap": 1},
+        {"categoria_n3": "Aceitunas y encurtidos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Nata para cocinar", "cap": 1},
+        {"categoria_n3": "Cebolla y ajo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Plato Ligero)",
+      "slots": [
+        {"categoria_n3": "Platos preparados fríos", "cap": 1},
+        {"categoria_n3": "Ensalada preparada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cóctel",
+      "slots": [
+        {"categoria_n3": "Hielo", "cap": 1},
+        {"categoria_n3": "Refresco de naranja y de limón", "cap": 1}
+      ]
+    }
+  ],
+  "Vino lambrusco y espumoso": [
+    {
+      "nombre": "Acompañamiento (Comida)",
+      "slots": [
+        {"categoria_n3": "Pizzas", "cap": 1},
+        {"categoria_n3": "Platos preparados calientes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Postre)",
+      "slots": [
+        {"categoria_n3": "Fruta variada", "cap": 1},
+        {"categoria_n3": "Tartas y churros", "cap": 1},
+        {"categoria_n3": "Bombones", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Aperitivo)",
+      "slots": [
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Embutido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Celebración",
+      "slots": [
+        {"categoria_n3": "Velas y decoración", "cap": 1},
+        {"categoria_n3": "Accesorios", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cóctel",
+      "slots": [
+        {"categoria_n3": "Licor", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    }
+  ],
+  "Vino rosado": [
+    {
+      "nombre": "Acompañamiento (Comida Ligera)",
+      "slots": [
+        {"categoria_n3": "Ensalada preparada", "cap": 1},
+        {"categoria_n3": "Patatas fritas y snacks", "cap": 1},
+        {"categoria_n3": "Arroz", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Pescado)",
+      "slots": [
+        {"categoria_n3": "Pescado", "cap": 1},
+        {"categoria_n3": "Marisco", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Carne)",
+      "slots": [
+        {"categoria_n3": "Aves y pollo", "cap": 1},
+        {"categoria_n3": "Cerdo", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Queso)",
+      "slots": [
+        {"categoria_n3": "Queso fresco", "cap": 1},
+        {"categoria_n3": "Queso untable", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cóctel",
+      "slots": [
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1},
+        {"categoria_n3": "Hielo", "cap": 1}
+      ]
+    }
+  ],
+  "Vino tinto": [
+    {
+      "nombre": "Acompañamiento (Carne/Caza)",
+      "slots": [
+        {"categoria_n3": "Carne fresca y congelada", "cap": 1},
+        {"categoria_n3": "Vacuno", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Queso/Embutido)",
+      "slots": [
+        {"categoria_n3": "Queso curado", "cap": 1},
+        {"categoria_n3": "Jamón y embutido curado", "cap": 1},
+        {"categoria_n3": "Picos, rosquilletas y picatostes", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Guiso)",
+      "slots": [
+        {"categoria_n3": "Verdura", "cap": 1},
+        {"categoria_n3": "Caldo líquido", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Acompañamiento (Plato Fuerte)",
+      "slots": [
+        {"categoria_n3": "Platos preparados calientes", "cap": 1},
+        {"categoria_n3": "Pasta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1}
+      ]
+    }
+  ],
+  "Yogures desnatados": [
+    {
+      "nombre": "Uso Desayuno (Básico)",
+      "slots": [
+        {"categoria_n3": "Fruta variada", "cap": 1},
+        {"categoria_n3": "Cereales y granola", "cap": 1, "opcional": true},
+        {"categoria_n3": "Semillas y frutos secos", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Merienda",
+      "slots": [
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Galletas y magdalenas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa/Base)",
+      "slots": [
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1},
+        {"categoria_n3": "Pepino y zanahoria", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Batido",
+      "slots": [
+        {"categoria_n3": "Leche y bebidas vegetales", "cap": 1},
+        {"categoria_n3": "Azúcar y edulcorante", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    }
+  ],
+  "Yogures griegos": [
+    {
+      "nombre": "Uso Postre (Completo)",
+      "slots": [
+        {"categoria_n3": "Mermelada y miel", "cap": 1},
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Cereales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Energético)",
+      "slots": [
+        {"categoria_n3": "Avena y semillas", "cap": 1},
+        {"categoria_n3": "Fruta variada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsa)",
+      "slots": [
+        {"categoria_n3": "Especias", "cap": 1},
+        {"categoria_n3": "Aceite de oliva", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Complemento",
+      "slots": [
+        {"categoria_n3": "Café soluble", "cap": 1},
+        {"categoria_n3": "Barritas de cereales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Dulce)",
+      "slots": [
+        {"categoria_n3": "Chocolate", "cap": 1},
+        {"categoria_n3": "Bollería envasada", "cap": 1}
+      ]
+    }
+  ],
+  "Yogures líquidos": [
+    {
+      "nombre": "Uso Merienda (Básico)",
+      "slots": [
+        {"categoria_n3": "Galletas desayuno y magdalenas", "cap": 1},
+        {"categoria_n3": "Fruta variada y otros sabores", "cap": 1},
+        {"categoria_n3": "Chocolate", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno (Completo)",
+      "slots": [
+        {"categoria_n3": "Cereales", "cap": 1},
+        {"categoria_n3": "Leche y bebidas vegetales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Deporte",
+      "slots": [
+        {"categoria_n3": "Barritas de cereales", "cap": 1},
+        {"categoria_n3": "Agua sin gas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Infantil",
+      "slots": [
+        {"categoria_n3": "Alimentación infantil", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Refresco",
+      "slots": [
+        {"categoria_n3": "Zumo", "cap": 1},
+        {"categoria_n3": "Refresco de té y sin gas", "cap": 1}
+      ]
+    }
+  ],
+  "Yogures naturales y sabores": [
+    {
+      "nombre": "Uso Postre (Básico)",
+      "slots": [
+        {"categoria_n3": "Cereales y granola", "cap": 1},
+        {"categoria_n3": "Fruta", "cap": 1},
+        {"categoria_n3": "Miel y azúcar", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Cocina (Salsas)",
+      "slots": [
+        {"categoria_n3": "Aceite, vinagre y sal", "cap": 1},
+        {"categoria_n3": "Especias", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre (Complemento)",
+      "slots": [
+        {"categoria_n3": "Flan y natillas", "cap": 1},
+        {"categoria_n3": "Tartas y churros", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Desayuno",
+      "slots": [
+        {"categoria_n3": "Frutos secos", "cap": 1},
+        {"categoria_n3": "Tostadas", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Batido",
+      "slots": [
+        {"categoria_n3": "Fruta congelada", "cap": 1},
+        {"categoria_n3": "Cacao soluble", "cap": 1}
+      ]
+    }
+  ],
+  "Yogures y postres infantiles": [
+    {
+      "nombre": "Alimentación Infantil (Básico)",
+      "slots": [
+        {"categoria_n3": "Galletas y magdalenas", "cap": 1},
+        {"categoria_n3": "Biberón y chupete", "cap": 1},
+        {"categoria_n3": "Tarritos de fruta", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Alimentación Infantil (Complemento)",
+      "slots": [
+        {"categoria_n3": "Alimentación infantil", "cap": 1},
+        {"categoria_n3": "Leche y bebidas vegetales", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Merienda",
+      "slots": [
+        {"categoria_n3": "Zumo", "cap": 1},
+        {"categoria_n3": "Fruta variada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Postre",
+      "slots": [
+        {"categoria_n3": "Chocolate con leche", "cap": 1},
+        {"categoria_n3": "Bollería envasada", "cap": 1}
+      ]
+    },
+    {
+      "nombre": "Uso Higiene",
+      "slots": [
+        {"categoria_n3": "Toallitas y pañales", "cap": 1},
+        {"categoria_n3": "Aseo y cuidado", "cap": 1}
+      ]
+    }
+  ]
+}

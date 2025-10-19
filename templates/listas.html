@@ -1,0 +1,369 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-6xl mx-auto py-8">
+    <h1 class="text-3xl font-bold text-gray-900 mb-6">Mis Listas de Compra</h1>
+
+    <div class="bg-white shadow-xl rounded-lg p-6 mb-8 border border-gray-200">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4">Gestión de Listas</h2>
+        
+        <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-8">
+
+            <div class="flex-1 border p-4 rounded-lg bg-gray-50">
+                <h3 class="font-bold text-lg text-green-700 mb-3">Crear Nueva Lista</h3>
+                <form method="POST" action="{{ url_for('listas') }}" class="flex space-x-2">
+                    <input type="text" name="new_list_name" required
+                           class="flex-grow px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                           placeholder="Ej: Compra Mensual, Fin de Semana" maxlength="50">
+                    <button type="submit" name="action" value="create_list" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-150">
+                        Crear
+                    </button>
+                </form>
+                {% if error_message %}
+                <p class="text-red-500 text-sm mt-2">{{ error_message }}</p>
+                {% endif %}
+            </div>
+
+            <div class="flex-1 border p-4 rounded-lg bg-gray-50">
+                <h3 class="font-bold text-lg text-green-700 mb-3">Seleccionar Lista Activa</h3>
+                
+                {% if all_lists|length > 0 %}
+                <form method="POST" action="{{ url_for('listas') }}" class="flex space-x-2">
+                    <select name="select_list" required 
+                            class="flex-grow px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                        <option value="" disabled {% if not active_list_name %}selected{% endif %}>--- Elige una lista ---</option>
+                        {% for name, content in all_lists.items() %}
+                        <option value="{{ name }}" {% if name == active_list_name %}selected{% endif %}>
+                            {{ name }} ({{ content|length }} productos)
+                        </option>
+                        {% endfor %}
+                    </select>
+                    <button type="submit" name="action" value="select_list" class="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-150">
+                        Activar
+                    </button>
+                </form>
+                {% else %}
+                <p class="text-gray-500">No tienes listas guardadas. ¡Crea una para empezar!</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+
+    {% if active_list_name %}
+    <div class="bg-white shadow-xl rounded-lg p-6">
+        <div class="flex justify-between items-center mb-4 border-b pb-4">
+            <h2 class="text-2xl font-bold text-gray-800">Lista Activa: {{ active_list_name }}</h2>
+            
+            <div class="flex space-x-3">
+                <form method="POST" action="{{ url_for('listas') }}" onsubmit="return confirm('¿Estás seguro de que quieres eliminar la lista \'{{ active_list_name }}\'?');">
+                    <input type="hidden" name="list_to_delete" value="{{ active_list_name }}">
+                    <button type="submit" name="action" value="delete_list" class="bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-150 flex items-center">
+                        <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3"></path></svg>
+                        Eliminar Lista
+                    </button>
+                </form>
+                
+                <button id="add-list-to-cart-btn" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-150 flex items-center disabled:opacity-50" data-list-name="{{ active_list_name }}" {% if not current_list_content or current_list_content|length == 0 %}disabled{% endif %}>
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    Añadir Lista al Carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="mb-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-3">Añadir productos a **{{ active_list_name }}**</h3>
+            <div class="relative">
+                <input type="text" id="list-search-input" placeholder="Busca productos para añadir a la lista (Ej: Leche, Manzana)" 
+                       class="w-full p-3 pl-10 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                <svg class="w-5 h-5 absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>
+            
+            <div id="list-search-results" class="mt-2 space-y-2 max-h-64 overflow-y-auto border border-gray-100 rounded-lg p-2 shadow-inner hidden">
+                </div>
+        </div>
+
+
+        <h3 class="text-xl font-semibold text-gray-800 mb-3 border-t pt-4">Productos en la lista</h3>
+        
+        <div id="active-list-container" class="space-y-4">
+            {% if current_list_content|length > 0 %}
+                {% for product_id, item in current_list_content.items() %}
+                <div class="flex items-center justify-between border-b pb-2 last:border-b-0" data-product-id="{{ product_id }}">
+                    <div class="flex-grow mr-4">
+                        <p class="font-semibold text-gray-900">{{ item.name }}</p>
+                        <p class="text-sm text-gray-500">{{ item.price | round(2) }} €</p>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <span class="text-lg font-bold text-gray-800">{{ item.quantity }} ud.</span>
+                        <button class="text-red-500 hover:text-red-700 transition duration-150 remove-list-item-btn" data-product-id="{{ product_id }}" data-list-name="{{ active_list_name }}">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3"></path></svg>
+                        </button>
+                    </div>
+                </div>
+                {% endfor %}
+            {% else %}
+                <p class="text-gray-500 text-center py-5">La lista **{{ active_list_name }}** está vacía. Usa el buscador de arriba para añadir productos.</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+    {% else %}
+    <div class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-4" role="alert">
+        <p class="font-bold">¡Atención!</p>
+        <p>No has seleccionado ninguna lista. Crea una nueva o selecciona una de las existentes arriba para empezar a gestionar tus productos.</p>
+    </div>
+    {% endif %}
+</div>
+
+<script>
+    const searchInput = document.getElementById('list-search-input');
+    const searchResultsDiv = document.getElementById('list-search-results');
+    const activeListContainer = document.getElementById('active-list-container');
+    const addListToCartBtn = document.getElementById('add-list-to-cart-btn');
+    const activeListName = addListToCartBtn ? addListToCartBtn.dataset.listName : null;
+    let searchTimeout;
+
+    // ====================================================================
+    // FUNCIÓN DE UTILIDAD: Renderizar un ítem de la lista activa
+    // ====================================================================
+    function renderActiveListItem(item) {
+        return `
+            <div class="flex items-center justify-between border-b pb-2 last:border-b-0" data-product-id="${item.id}">
+                <div class="flex-grow mr-4">
+                    <p class="font-semibold text-gray-900">${item.name}</p>
+                    <p class="text-sm text-gray-500">${item.price.toFixed(2)} €</p>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <span class="text-lg font-bold text-gray-800">${item.quantity} ud.</span>
+                    <button class="text-red-500 hover:text-red-700 transition duration-150 remove-list-item-btn" data-product-id="${item.id}" data-list-name="${activeListName}">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3"></path></svg>
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
+    // ====================================================================
+    // FUNCIÓN DE UTILIDAD: Renderizar un resultado de búsqueda
+    // ====================================================================
+    function renderSearchResult(product) {
+        return `
+            <div class="flex items-center justify-between p-2 border-b border-gray-100 bg-white hover:bg-gray-50 transition duration-100">
+                <div class="flex-grow truncate mr-4">
+                    <p class="font-semibold text-gray-800 truncate">${product.name}</p>
+                    <p class="text-sm text-gray-500">${product.price} €</p>
+                </div>
+                <button class="bg-green-500 hover:bg-green-600 text-white text-sm font-semibold py-1 px-3 rounded-lg transition duration-150 add-to-list-btn"
+                        data-product-id="${product.id}" data-list-name="${activeListName}">
+                    Añadir 1 ud.
+                </button>
+            </div>
+        `;
+    }
+    
+    // ====================================================================
+    // FUNCIÓN PRINCIPAL: Buscar productos para añadir
+    // ====================================================================
+    async function searchListProducts() {
+        const query = searchInput.value.trim();
+
+        if (query.length < 3) {
+            searchResultsDiv.innerHTML = '<p class="text-center text-sm text-gray-500 py-2">Escribe al menos 3 caracteres para buscar.</p>';
+            searchResultsDiv.classList.add('hidden');
+            return;
+        }
+
+        try {
+            const response = await fetch(`/api/listas/search?q=${encodeURIComponent(query)}`);
+            const results = await response.json();
+
+            searchResultsDiv.innerHTML = '';
+            searchResultsDiv.classList.remove('hidden');
+
+            if (results.length === 0) {
+                searchResultsDiv.innerHTML = '<p class="text-center text-sm text-gray-500 py-2">No se encontraron productos.</p>';
+            } else {
+                results.forEach(product => {
+                    searchResultsDiv.innerHTML += renderSearchResult(product);
+                });
+                // Re-asignar eventos a los nuevos botones de añadir
+                document.querySelectorAll('.add-to-list-btn').forEach(btn => {
+                    btn.addEventListener('click', handleAddToList);
+                });
+            }
+        } catch (error) {
+            console.error('Error en la búsqueda de productos para lista:', error);
+            searchResultsDiv.innerHTML = '<p class="text-center text-sm text-red-500 py-2">Error al buscar.</p>';
+        }
+    }
+
+    // ====================================================================
+    // MANEJADOR: Añadir un producto a la lista (API)
+    // ====================================================================
+    async function handleAddToList(event) {
+        const btn = event.currentTarget;
+        const productId = btn.dataset.productId;
+        const listName = btn.dataset.listName;
+        
+        btn.disabled = true;
+        btn.textContent = 'Añadiendo...';
+        
+        try {
+            const response = await fetch('/api/listas/add', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ product_id: productId, list_name: listName })
+            });
+            const data = await response.json();
+            
+            if (data.success) {
+                btn.textContent = 'Añadido ✔️';
+                updateListUI(data.updated_list_item);
+            } else {
+                alert(data.message || "Error al añadir a la lista.");
+                btn.textContent = 'Error';
+            }
+        } catch (error) {
+            console.error('Fallo en la API de añadir a lista:', error);
+            alert('Fallo de conexión al añadir a la lista.');
+            btn.textContent = 'Error';
+        } finally {
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.textContent = 'Añadir 1 ud.';
+            }, 1000);
+        }
+    }
+
+    // ====================================================================
+    // MANEJADOR: Eliminar un producto de la lista (API)
+    // ====================================================================
+    async function handleRemoveFromList(event) {
+        const btn = event.currentTarget;
+        const productId = btn.dataset.productId;
+        const listName = btn.dataset.listName;
+
+        if (!confirm(`¿Seguro que quieres eliminar este producto de la lista '${listName}'?`)) return;
+
+        try {
+            const response = await fetch(`/api/listas/remove/${listName}/${productId}`, {
+                method: 'DELETE'
+            });
+            const data = await response.json();
+
+            if (data.success) {
+                // Eliminar el elemento del DOM
+                const itemDiv = activeListContainer.querySelector(`div[data-product-id="${productId}"]`);
+                if (itemDiv) itemDiv.remove();
+                
+                // Si la lista queda vacía, actualizar el mensaje y deshabilitar el botón de añadir a carrito
+                if (activeListContainer.children.length === 0) {
+                    activeListContainer.innerHTML = `<p class="text-gray-500 text-center py-5">La lista **${listName}** está vacía. Usa el buscador de arriba para añadir productos.</p>`;
+                    addListToCartBtn.disabled = true;
+                }
+            } else {
+                alert(data.message || "Error al eliminar de la lista.");
+            }
+        } catch (error) {
+            console.error('Fallo en la API de eliminar de lista:', error);
+            alert('Fallo de conexión al eliminar de la lista.');
+        }
+    }
+
+    // ====================================================================
+    // MANEJADOR: Añadir toda la lista al carrito (API)
+    // ====================================================================
+    async function handleAddListToCart(event) {
+        const btn = event.currentTarget;
+        const listName = btn.dataset.listName;
+
+        btn.disabled = true;
+        btn.textContent = 'Cargando carrito...';
+
+        try {
+            const response = await fetch(`/api/listas/to_cart/${listName}`, {
+                method: 'POST'
+            });
+            const data = await response.json();
+
+            if (data.success) {
+                btn.textContent = '¡Añadido! ✔️';
+                // Actualizar la info global del carrito en la cabecera
+                updateGlobalCartInfo(parseFloat(data.new_total), parseInt(data.cart_count)); 
+                // Asegúrate de que la función updateGlobalCartInfo (que está en base.html) sea accesible.
+            } else {
+                alert(data.message || "Error al añadir la lista al carrito.");
+            }
+        } catch (error) {
+            console.error('Fallo en la API de añadir lista a carrito:', error);
+            alert('Fallo de conexión.');
+        } finally {
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.textContent = 'Añadir Lista al Carrito';
+            }, 1500);
+        }
+    }
+
+
+    // ====================================================================
+    // FUNCIÓN: Actualizar la interfaz de la lista activa
+    // ====================================================================
+    function updateListUI(updatedItem) {
+        const existingDiv = activeListContainer.querySelector(`div[data-product-id="${updatedItem.id}"]`);
+        
+        // Si la lista estaba vacía con el mensaje, eliminar ese mensaje
+        if (activeListContainer.children.length === 1 && activeListContainer.querySelector('p')) {
+             activeListContainer.innerHTML = '';
+        }
+
+        if (existingDiv) {
+            // Si el producto ya estaba, actualizar la cantidad
+            const quantitySpan = existingDiv.querySelector('.text-lg.font-bold');
+            if (quantitySpan) quantitySpan.textContent = `${updatedItem.quantity} ud.`;
+        } else {
+            // Si es un producto nuevo, renderizar el HTML y añadirlo
+            activeListContainer.innerHTML += renderActiveListItem(updatedItem);
+            // Re-asignar eventos a los nuevos botones de eliminar
+            activeListContainer.querySelector(`[data-product-id="${updatedItem.id}"] .remove-list-item-btn`).addEventListener('click', handleRemoveFromList);
+        }
+
+        // Asegurar que el botón de añadir al carrito esté activo
+        if (addListToCartBtn) addListToCartBtn.disabled = false;
+    }
+
+
+    // ====================================================================
+    // INICIALIZACIÓN DE EVENTOS
+    // ====================================================================
+    
+    if (searchInput) {
+        // Evento de búsqueda con debounce (para no saturar el servidor)
+        searchInput.addEventListener('input', () => {
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(searchListProducts, 300); // Espera 300ms antes de buscar
+        });
+        
+        // Cerrar resultados de búsqueda al hacer clic fuera
+        document.addEventListener('click', (e) => {
+            if (!searchResultsDiv.contains(e.target) && e.target !== searchInput) {
+                searchResultsDiv.classList.add('hidden');
+            }
+        });
+    }
+
+    // Asignar evento al botón de añadir lista a carrito (solo si existe)
+    if (addListToCartBtn) {
+        addListToCartBtn.addEventListener('click', handleAddListToCart);
+    }
+    
+    // Asignar eventos a los botones de eliminar ítems ya cargados (solo si existen)
+    if (activeListContainer) {
+        activeListContainer.querySelectorAll('.remove-list-item-btn').forEach(btn => {
+            btn.addEventListener('click', handleRemoveFromList);
+        });
+    }
+</script>
+{% endblock %}

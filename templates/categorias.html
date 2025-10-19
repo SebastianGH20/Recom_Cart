@@ -1,0 +1,528 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="flex">
+    
+    <div class="w-1/5 bg-white border-r p-4 sticky top-[65px] self-start max-h-[calc(100vh-65px)] overflow-y-auto">
+        <h2 class="text-lg font-semibold mb-3 text-gray-800">Categorías</h2>
+        <ul>
+            {% for main_cat, sub_cats in categorias.items() %}
+            <li class="py-1">
+                {% set is_main_active = (main_cat == active_main_category) %}
+                
+                <a href="{{ url_for('categorias', main_cat_name=main_cat) }}" 
+                   class="block px-2 py-1 rounded-md text-sm transition duration-150 flex justify-between items-center 
+                   {% if is_main_active %}bg-green-100 font-bold text-green-700{% else %}text-gray-700 hover:bg-gray-100{% endif %}">
+                    <span>{{ main_cat }}</span>
+                    <svg class="w-4 h-4 transform transition-transform {% if is_main_active %}rotate-90{% endif %}" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </a>
+                
+                {% if is_main_active %}
+                <ul class="ml-4 mt-1 border-l pl-2 text-xs">
+                    {% for sub_cat in sub_categories %}
+                    <li class="py-0.5">
+                        {% set is_sub_active = (sub_cat.name == active_sub_category) %}
+                        <a href="{{ url_for('categorias', main_cat_name=active_main_category, sub_cat_name=sub_cat.name) }}" 
+                           class="block text-gray-600 hover:text-green-700 {% if is_sub_active %}font-bold text-green-700{% endif %}">
+                           {{ sub_cat.name }}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="w-1/2 p-4">
+        
+        <h1 class="text-3xl font-bold mb-6 text-gray-800">{{ active_sub_category }}</h1>
+        <p class="text-gray-500 mb-6">Categoría principal: <span class="font-semibold">{{ active_main_category }}</span></p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            {% for producto in productos %}
+            <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition duration-300 flex flex-col p-4">
+                <img class="h-32 object-contain mx-auto mb-4" src="{{ producto.image_url }}" alt="{{ producto.nombre }}">
+                <p class="text-xs text-gray-500 mb-1">{{ producto.categoria_n3 or producto.categoria_n2 }}</p>
+                <h3 class="font-semibold text-gray-800 flex-grow">{{ producto.nombre }}</h3>
+                
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-xl font-bold text-green-700">{{ "%.2f"|format(producto.precio) }} €</span>
+                    <button class="add-to-cart bg-yellow-400 hover:bg-yellow-500 text-gray-800 font-bold py-1 px-3 rounded-full text-sm transition duration-150 shadow-md" 
+                            data-product-id="{{ producto.id }}" 
+                            data-product-name="{{ producto.nombre }}">
+                        Añadir al carro
+                    </button>
+                </div>
+            </div>
+            {% endfor %}
+
+        </div>
+        
+        {% if not productos %}
+            <div class="p-6 text-center text-gray-500 border border-dashed rounded-lg">
+                No hay productos disponibles en esta subcategoría.
+            </div>
+        {% endif %}
+    </div>
+
+        <div id="recommendation-widget" class="w-1/4 p-4 border-l bg-gray-50 sticky top-[65px] self-start hidden" style="max-height: calc(100vh - 65px); overflow-y: auto;">
+    <h2 class="text-xl font-bold text-green-700 mb-4 border-b pb-2">💡 Recomendaciones</h2>
+
+    <div class="space-y-4"> 
+
+        <div id="recom-complementarios-widget" class="bg-white p-3 rounded-lg shadow-sm border border-green-200 hidden">
+            <h3 class="text-md font-semibold text-gray-800 mb-2 flex items-center">
+                <span class="bg-blue-100 text-blue-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Receta</span>
+                Completa tu plato
+            </h3>
+            <p class="text-sm text-gray-500 mb-2">Añade estos ingredientes para tu receta de pasta.</p>
+            <div id="recom-complementarios-list" class="space-y-2">
+            </div>
+        </div>
+
+        <div id="recom-similares-widget" class="bg-white p-3 rounded-lg shadow-sm border border-yellow-200 hidden">
+            <h3 class="text-md font-semibold text-gray-800 mb-2 flex items-center">
+                <span class="bg-yellow-100 text-yellow-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Alternativas</span>
+                Sustitutos y Precios
+            </h3>
+            <p id="recom-similares-base-product" class="text-sm text-gray-500 mb-2 hidden"></p>
+            <div id="recom-similares-list" class="space-y-3">
+            </div>
+        </div>
+
+        <div id="recom-ofertas" class="bg-red-50 p-3 rounded-lg shadow-sm border border-red-300 hidden">
+            <h3 class="text-md font-semibold text-red-700 mb-2 flex items-center">
+                <span class="bg-red-200 text-red-900 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">¡OFERTA!</span>
+                Hoy más barato
+            </h3>
+            <div id="recom-ofertas-list" class="space-y-2">
+            </div>
+        </div>
+    
+        <div id="recom-reposicion-widget" class="bg-white p-3 rounded-lg shadow-sm border border-gray-300 hidden">
+            <h3 class="text-md font-semibold text-gray-800 mb-2 flex items-center">
+                <span class="bg-gray-200 text-gray-700 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Historial</span>
+                Te toca reponer
+            </h3>
+            <div id="recom-reposicion-list" class="space-y-3">
+            </div>
+        </div>
+
+    </div> </div>
+
+
+<script>
+        // 1. OBTENCIÓN DE ELEMENTOS DEL DOM (para actualizar la interfaz)
+    // Buscamos los elementos en la barra superior (definidos en 'base.html') por su ID.
+    const cartTotalElement = document.getElementById('cart-total'); 
+    const cartCountElement = document.getElementById('cart-count');
+
+    // Enlaza el widget completo de la columna lateral (para ocultar/mostrar toda la columna)
+    const panel = document.getElementById('recommendation-widget'); 
+
+    // El contenedor completo del widget Complementario (para ocultar/mostrar este bloque de Receta)
+    // NOTA: Usamos el ID corregido que hemos puesto en el HTML.
+    const complementariosWidget = document.getElementById('recom-complementarios-widget'); 
+
+    // El contenedor donde SÓLO se inyectan los items de lista (el 'space-y-2')
+    const complementariosListContainer = document.getElementById('recom-complementarios-list');
+
+
+    const similaresWidget = document.getElementById('recom-similares-widget'); 
+    const similaresListContainer = document.getElementById('recom-similares-list');
+    const similaresBaseProductP = document.getElementById('recom-similares-base-product'); // Para el texto "Alternativas para:"
+
+
+    const offerWidget = document.getElementById('recom-ofertas'); 
+    const offerListContainer = document.getElementById('recom-ofertas-list'); 
+
+
+    // 🌟 NUEVOS elementos para Reposición
+    const replenishWidget = document.getElementById('recom-reposicion-widget'); 
+    const replenishListContainer = document.getElementById('recom-reposicion-list'); 
+
+    // Eliminamos la variable 'cardsContainer' y el ID duplicado 'recom-complementarios' del JS
+    
+    // ====================================================================================
+    // 2. FUNCIÓN PARA CREAR EL ITEM DE LISTA HTML DE UN PRODUCTO COMPLEMENTARIO (CORREGIDA V3)
+    // ====================================================================================
+    function createRecommendationCard(product) {
+        const priceFormatted = product.price ? product.price.toFixed(2) : '0.00';
+        
+        // Comprobación de ID para deshabilitar el botón si el ID es nulo o indefinido
+        const isClickable = product.id !== null && product.id !== undefined;
+        const buttonText = isClickable ? '+ Añadir' : '❌ No ID'; 
+        
+        const buttonClass = isClickable 
+            ? 'text-green-600 hover:text-green-800 font-semibold text-xs ml-2 flex-shrink-0' 
+            : 'text-gray-400 font-semibold text-xs ml-2 flex-shrink-0 cursor-default';
+        const buttonAction = isClickable ? 'onclick="handleAddToCart(event)"' : 'disabled';
+
+
+        return `
+            <div class="flex items-center justify-between text-sm py-0.5 border-b border-green-200 last:border-b-0">
+                
+                <span class="text-gray-700 font-medium truncate flex-grow-0 w-3/5 mr-1">
+                    ${product.name}
+                </span>
+                
+                <span class="text-sm font-bold text-gray-800 flex-grow text-left whitespace-nowrap w-1/5">
+                    ${priceFormatted} € 
+                </span>
+                
+                <button class="${buttonClass} w-1/5"
+                        data-product-id="${product.id || ''}" 
+                        ${buttonAction}>
+                        ${buttonText}
+                </button>
+            </div>
+        `;
+    }
+
+    // ====================================================================================
+// 2b. FUNCIÓN PARA CREAR EL ITEM HTML DE UN PRODUCTO SIMILAR/ALTERNATIVO
+// ====================================================================================
+// ====================================================================================
+// 2b. FUNCIÓN PARA CREAR EL ITEM HTML DE UN PRODUCTO SIMILAR/ALTERNATIVO (MEJORADO)
+// ====================================================================================
+function createSimilarRecommendationCard(product) {
+    // Usamos el precio ya formateado desde el API
+    const priceFormatted = product.price ? product.price.toFixed(2) : '0.00';
+    let tagClass = 'text-blue-600';
+    let tagText = 'Sustituto';
+    let borderColor = 'border-blue-100';
+
+    // Determinar la etiqueta basada en el tipo de recomendación
+    if (product.type.includes('Barata')) {
+        tagClass = 'text-green-600';
+        tagText = 'Alternativa Barata';
+        borderColor = 'border-green-100';
+    } else if (product.type.includes('Premium')) {
+        tagClass = 'text-red-600';
+        tagText = 'Alternativa Premium';
+        borderColor = 'border-red-100';
+    } else if (product.type.includes('Relacionado')) {
+        tagText = 'Relacionado';
+        tagClass = 'text-purple-600';
+        borderColor = 'border-purple-100';
+    }
+
+    return `
+        <div class="flex items-center justify-between text-sm py-1 border-b ${borderColor} last:border-b-0">
+            <div class="flex flex-col flex-grow truncate mr-2">
+                <span class="text-gray-700 font-medium truncate">${product.name}</span>
+                <span class="text-xs ${tagClass} font-semibold">${tagText}</span>
+            </div>
+            <span class="text-sm font-bold text-gray-800 ml-auto mr-2 whitespace-nowrap">
+                ${priceFormatted} € 
+            </span>
+            <button class="text-green-600 hover:text-green-800 font-semibold text-xs ml-2 flex-shrink-0"
+                    data-product-id="${product.id}"
+                    onclick="handleAddToCart(event)">
+                + Añadir
+            </button>
+        </div>
+    `;
+}
+
+// ====================================================================================
+// 3b. FUNCIÓN PRINCIPAL PARA RENDERIZAR RECOMENDACIONES SIMILARES/ALTERNATIVAS
+// Esta función es llamada desde handleAddToCart
+// ====================================================================================
+// ====================================================================================
+// 3b. FUNCIÓN PRINCIPAL PARA RENDERIZAR RECOMENDACIONES SIMILARES/ALTERNATIVAS
+// Lógica corregida para aplicar un LÍMITE DE 2 a los sustitutos
+// ====================================================================================
+function renderSimilarRecommendations(recommendations, baseProductName) {
+    // 1. Limpiar el contenedor
+    similaresListContainer.innerHTML = '';
+    
+    // Unimos similares y relacionados, y aplicamos el límite (ej. 2)
+    const substitutos = [
+        ...(recommendations.similares || []),
+        ...(recommendations.relacionados || [])
+    ].slice(0, 2); // APLICAMOS EL LÍMITE MÁXIMO DE 2
+    
+    // Comprobar si hay recomendaciones para mostrar
+    const hasSubstitutes = substitutos.length > 0;
+    const hasAlternatives = recommendations.alternativas && 
+                            (recommendations.alternativas.cheapest || recommendations.alternativas.premium);
+
+    const hasAnyRecommendation = hasSubstitutes || hasAlternatives;
+
+    if (hasAnyRecommendation) {
+        // 2. Mostrar el widget completo y el panel
+        similaresWidget.classList.remove('hidden');
+        panel.classList.remove('hidden'); 
+        
+        // 3. Establecer el producto base y mostrar el párrafo
+        similaresBaseProductP.textContent = `Sustitutos y Alternativas para: ${baseProductName}`;
+        similaresBaseProductP.classList.remove('hidden');
+
+        // 4. Dibujar Alternativas de Precio (Premium y Barata, primero Premium)
+        if (recommendations.alternativas.premium) {
+             similaresListContainer.innerHTML += createSimilarRecommendationCard(recommendations.alternativas.premium);
+        }
+        
+        if (recommendations.alternativas.cheapest) {
+             similaresListContainer.innerHTML += createSimilarRecommendationCard(recommendations.alternativas.cheapest);
+        }
+        
+        // 5. Dibujar Sustitutos Similares y Relacionados (Máximo 2)
+        if (hasSubstitutes) {
+            substitutos.forEach(product => {
+                similaresListContainer.innerHTML += createSimilarRecommendationCard(product);
+            });
+        }
+
+    } else {
+        // Ocultar el widget si no hay nada que mostrar
+        similaresWidget.classList.add('hidden');
+        similaresBaseProductP.classList.add('hidden');
+    }
+}
+
+// categorias.html (Bloque <script>, antes de handleAddToCart)
+
+// ====================================================================================
+// FUNCIÓN PARA CREAR EL ITEM HTML DE UNA OFERTA
+// ====================================================================================
+function createOfferCard(offer) {
+    // Aseguramos que los precios sean números para calcular la diferencia
+    const precioActual = parseFloat(offer.precio_actual.replace(' €', ''));
+    const precioAntes = parseFloat(offer.precio_antes.replace(' €', ''));
+    
+    // Calcula la diferencia de precio (para mostrar el ahorro)
+    const ahorro = (precioAntes - precioActual).toFixed(2);
+    
+    return `
+        <div class="flex items-center justify-between text-sm py-1 border-b border-red-200 pb-1 last:border-b-0">
+            <div class="flex flex-col flex-grow truncate mr-2">
+                <span class="text-gray-700 font-medium truncate">${offer.nombre_producto}</span>
+                <span class="text-xs text-gray-500 line-through">Antes: ${precioAntes.toFixed(2)} €</span>
+            </div>
+            <div class="flex flex-col items-end flex-shrink-0">
+                <span class="text-sm font-bold text-red-600 whitespace-nowrap">${precioActual.toFixed(2)} €</span>
+                <span class="text-xs text-red-700 font-semibold whitespace-nowrap">Ahorro: ↓ ${ahorro} €</span>
+            </div>
+            <button class="text-green-600 hover:text-green-800 font-semibold text-xs ml-2 flex-shrink-0"
+                    data-product-id="${offer.producto_id}"
+                    onclick="handleAddToCart(event)">
+                + Añadir
+            </button>
+        </div>
+    `;
+}
+
+// ====================================================================================
+// FUNCIÓN PARA RENDERIZAR LAS OFERTAS ROTADAS
+// ====================================================================================
+function renderOffers(offers) {
+    offerListContainer.innerHTML = ''; // Limpiar el contenedor
+    
+    if (offers && offers.length > 0) {
+        // Mostrar el widget y asegurar que el panel lateral esté visible
+        offerWidget.classList.remove('hidden'); 
+        panel.classList.remove('hidden');       
+        
+        offers.forEach(offer => {
+            offerListContainer.innerHTML += createOfferCard(offer);
+        });
+    } else {
+        offerWidget.classList.add('hidden'); // Ocultar si no hay ofertas
+    }
+}
+
+// ====================================================================================
+// FUNCIÓN PARA CREAR EL ITEM HTML DE UNA RECOMENDACIÓN DE REPOSICIÓN
+// ====================================================================================
+function createReplenishCard(product) {
+    let tagClass = 'text-gray-500 bg-gray-100';
+    let icon = '🛒'; 
+    
+    // 1. Asignar estilo basado en la Prioridad ('Alta' o 'Media')
+    if (product.priority === 'Alta') {
+        // Estilo de alerta crítica para productos "atrasados"
+        tagClass = 'text-red-700 bg-red-100 font-semibold';
+        icon = '🚨';
+    } else if (product.priority === 'Media') {
+        // Estilo de aviso para productos "próximos"
+        tagClass = 'text-yellow-700 bg-yellow-100 font-medium';
+        icon = '🗓️';
+    }
+    
+    // 2. Convertir el formato **Producto** en el mensaje a una etiqueta HTML
+    // Esto asegura que el nombre del producto se vea en negrita dentro del mensaje
+    const styledMessage = product.message.replace(/\*\*(.*?)\*\*/g, '<span class="font-bold">$1</span>');
+
+    return `
+        <div class="flex items-start justify-between text-sm py-2 border-b border-gray-200 last:border-b-0">
+            <div class="flex flex-col flex-grow truncate mr-2">
+                <span class="text-gray-700 font-medium truncate flex items-center">
+                    <span class="mr-1">${icon}</span> ${product.name}
+                </span>
+                <span class="text-xs ${tagClass} px-1 py-0.5 rounded inline-block mt-0.5 max-w-full">${styledMessage}</span>
+            </div>
+            <button class="text-green-600 hover:text-green-800 font-semibold text-xs ml-2 flex-shrink-0 mt-1"
+                    data-product-id="${product.id}"
+                    onclick="handleAddToCart(event)">
+                + Añadir
+            </button>
+        </div>
+    `;
+}
+
+
+// ====================================================================================
+// FUNCIÓN PARA RENDERIZAR LAS RECOMENDACIONES DE REPOSICIÓN
+// ====================================================================================
+function renderReplenishRecommendations(recommendations) {
+    // 1. Limpiar el contenedor
+    replenishListContainer.innerHTML = ''; 
+    
+    // 2. Comprobar si hay recomendaciones
+    if (recommendations && recommendations.length > 0) {
+        // Mostrar el widget y el panel lateral
+        replenishWidget.classList.remove('hidden'); 
+        panel.classList.remove('hidden');       
+        
+        recommendations.forEach(product => {
+            replenishListContainer.innerHTML += createReplenishCard(product);
+        });
+    } else {
+        // Ocultar si no hay recomendaciones
+        replenishWidget.classList.add('hidden'); 
+    }
+}
+
+
+// ====================================================================================
+    
+    // 3. FUNCIÓN PRINCIPAL PARA MANEJAR EL EVENTO DE AÑADIR AL CARRITO
+    // Es asíncrona porque debe esperar la respuesta de la API (fetch).
+    async function handleAddToCart(event) {
+    event.preventDefault();
+
+    const button = event.currentTarget; 
+    const productId = button.dataset.productId; 
+    
+    if (!productId) return; 
+
+    // --- 1. Estado de Carga (Feedback al usuario) ---
+    button.disabled = true;
+    button.textContent = 'Añadiendo...';
+    
+    try {
+        // 3.2. LLamada a la API de Flask
+        const response = await fetch(`/api/add_to_cart_and_recommend/${productId}`, {
+            method: 'POST', 
+            headers: {
+                'Content-Type': 'application/json'
+            }
+        });
+        
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        // 3.3. Procesar la Respuesta
+        if (data.success) {
+            // --- 2. Actualización del Carrito y Total ---
+            cartTotalElement.textContent = data.new_total;
+            cartCountElement.textContent = data.cart_count;
+            
+            button.textContent = '¡Añadido!';
+
+            // 3.4. Procesar y actualizar las Recomendaciones
+            
+            // ==========================================================
+            // Lógica para Productos COMPLEMENTARIOS (Tu código original)
+            // ==========================================================
+            const complementaryRecommendations = data.complementary_recommendations;
+
+            if (complementaryRecommendations && complementaryRecommendations.length > 0) {
+                complementariosWidget.classList.remove('hidden'); 
+                panel.classList.remove('hidden'); 
+                complementariosListContainer.innerHTML = ''; 
+                
+                complementaryRecommendations.forEach(product => {
+                    complementariosListContainer.innerHTML += createRecommendationCard(product); 
+                });
+            } else {
+                complementariosWidget.classList.add('hidden');
+            }
+
+
+            
+            
+            // ==========================================================
+            // NUEVA Lógica para Similares y Alternativas (Clave aquí)
+            // ==========================================================
+            const similarRecommendations = data.similar_recommendations;
+            const addedProductName = data.added_product_name; // Nombre que ya devuelve el app.py
+
+            if (similarRecommendations) {
+                // Esta función se encarga de dibujar y ocultar/mostrar el widget 'similares'
+                renderSimilarRecommendations(similarRecommendations, addedProductName);
+                
+                // Si hay recomendaciones similares, aseguramos que el panel lateral esté visible
+                if (!panel.classList.contains('hidden') && 
+                    (similarRecommendations.similares.length > 0 || similarRecommendations.alternativas.cheapest)) {
+                    panel.classList.remove('hidden'); 
+                }
+            }
+
+
+            // ==========================================================
+            // 🌟 NUEVA LÓGICA: Procesar y Renderizar Ofertas Rotadas 🌟
+            // ==========================================================
+            const offers = data.offers; // Capturamos la nueva clave del JSON de app.py
+            if (offers) {
+                // Llama a la nueva función que definiste para dibujar las tarjetas de oferta.
+                renderOffers(offers); 
+            }
+            // ==========================================================
+
+
+            // ==========================================================
+            // 🌟 NUEVA LÓGICA: Procesar y Renderizar Reposición
+            // ==========================================================
+            const replenishRecommendations = data.replenish_recommendations; // Capturamos la nueva clave del JSON
+            if (replenishRecommendations) {
+                renderReplenishRecommendations(replenishRecommendations); // Dibuja el widget de reposición
+            }
+
+
+        } else {
+            console.error("Error al añadir al carrito:", data.message);
+            button.textContent = 'Error';
+        }
+
+    } catch (error) {
+        console.error('Fallo en la llamada a la API:', error);
+        alert('Ocurrió un error al añadir el producto.');
+        button.textContent = 'Reintentar';
+    } finally {
+        setTimeout(() => {
+            button.disabled = false; 
+            button.textContent = 'Añadir al carro'; 
+        }, 1000); 
+    }
+}
+
+
+
+    // 4. ASIGNACIÓN DE EVENT LISTENERS (Inicialización)
+    // Seleccionamos todos los botones que tienen la clase 'add-to-cart' (la clase que usaste en tu HTML).
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+        // Asignamos la función handleAddToCart para que se ejecute al hacer clic en cada uno de ellos.
+        button.addEventListener('click', handleAddToCart);
+    });
+
+</script>
+{% endblock %}

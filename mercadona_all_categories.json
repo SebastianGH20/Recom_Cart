@@ -1,0 +1,1070 @@
+[
+  {
+    "path": "Aceite, especias y salsas",
+    "level": 1,
+    "id": 12,
+    "name": "Aceite, especias y salsas"
+  },
+  {
+    "path": "Aceite, especias y salsas > Aceite, vinagre y sal",
+    "level": 2,
+    "id": 112,
+    "name": "Aceite, vinagre y sal"
+  },
+  {
+    "path": "Aceite, especias y salsas > Especias",
+    "level": 2,
+    "id": 115,
+    "name": "Especias"
+  },
+  {
+    "path": "Aceite, especias y salsas > Mayonesa, ketchup y mostaza",
+    "level": 2,
+    "id": 116,
+    "name": "Mayonesa, ketchup y mostaza"
+  },
+  {
+    "path": "Aceite, especias y salsas > Otras salsas",
+    "level": 2,
+    "id": 117,
+    "name": "Otras salsas"
+  },
+  {
+    "path": "Agua y refrescos",
+    "level": 1,
+    "id": 18,
+    "name": "Agua y refrescos"
+  },
+  {
+    "path": "Agua y refrescos > Agua",
+    "level": 2,
+    "id": 156,
+    "name": "Agua"
+  },
+  {
+    "path": "Agua y refrescos > Isotónico y energético",
+    "level": 2,
+    "id": 163,
+    "name": "Isotónico y energético"
+  },
+  {
+    "path": "Agua y refrescos > Refresco de cola",
+    "level": 2,
+    "id": 158,
+    "name": "Refresco de cola"
+  },
+  {
+    "path": "Agua y refrescos > Refresco de naranja y de limón",
+    "level": 2,
+    "id": 159,
+    "name": "Refresco de naranja y de limón"
+  },
+  {
+    "path": "Agua y refrescos > Tónica y bitter",
+    "level": 2,
+    "id": 161,
+    "name": "Tónica y bitter"
+  },
+  {
+    "path": "Agua y refrescos > Refresco de té y sin gas",
+    "level": 2,
+    "id": 162,
+    "name": "Refresco de té y sin gas"
+  },
+  {
+    "path": "Aperitivos",
+    "level": 1,
+    "id": 15,
+    "name": "Aperitivos"
+  },
+  {
+    "path": "Aperitivos > Aceitunas y encurtidos",
+    "level": 2,
+    "id": 135,
+    "name": "Aceitunas y encurtidos"
+  },
+  {
+    "path": "Aperitivos > Frutos secos y fruta desecada",
+    "level": 2,
+    "id": 133,
+    "name": "Frutos secos y fruta desecada"
+  },
+  {
+    "path": "Aperitivos > Patatas fritas y snacks",
+    "level": 2,
+    "id": 132,
+    "name": "Patatas fritas y snacks"
+  },
+  {
+    "path": "Arroz, legumbres y pasta",
+    "level": 1,
+    "id": 13,
+    "name": "Arroz, legumbres y pasta"
+  },
+  {
+    "path": "Arroz, legumbres y pasta > Arroz",
+    "level": 2,
+    "id": 118,
+    "name": "Arroz"
+  },
+  {
+    "path": "Arroz, legumbres y pasta > Legumbres",
+    "level": 2,
+    "id": 121,
+    "name": "Legumbres"
+  },
+  {
+    "path": "Arroz, legumbres y pasta > Pasta y fideos",
+    "level": 2,
+    "id": 120,
+    "name": "Pasta y fideos"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate",
+    "level": 1,
+    "id": 9,
+    "name": "Azúcar, caramelos y chocolate"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Azúcar y edulcorante",
+    "level": 2,
+    "id": 89,
+    "name": "Azúcar y edulcorante"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Chicles y caramelos",
+    "level": 2,
+    "id": 95,
+    "name": "Chicles y caramelos"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Chocolate",
+    "level": 2,
+    "id": 92,
+    "name": "Chocolate"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Golosinas",
+    "level": 2,
+    "id": 97,
+    "name": "Golosinas"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Mermelada y miel",
+    "level": 2,
+    "id": 90,
+    "name": "Mermelada y miel"
+  },
+  {
+    "path": "Azúcar, caramelos y chocolate > Turrones",
+    "level": 2,
+    "id": 833,
+    "name": "Turrones"
+  },
+  {
+    "path": "Bebé",
+    "level": 1,
+    "id": 24,
+    "name": "Bebé"
+  },
+  {
+    "path": "Bebé > Alimentación infantil",
+    "level": 2,
+    "id": 216,
+    "name": "Alimentación infantil"
+  },
+  {
+    "path": "Bebé > Biberón y chupete",
+    "level": 2,
+    "id": 219,
+    "name": "Biberón y chupete"
+  },
+  {
+    "path": "Bebé > Higiene y cuidado",
+    "level": 2,
+    "id": 218,
+    "name": "Higiene y cuidado"
+  },
+  {
+    "path": "Bebé > Toallitas y pañales",
+    "level": 2,
+    "id": 217,
+    "name": "Toallitas y pañales"
+  },
+  {
+    "path": "Bodega",
+    "level": 1,
+    "id": 19,
+    "name": "Bodega"
+  },
+  {
+    "path": "Bodega > Cerveza",
+    "level": 2,
+    "id": 164,
+    "name": "Cerveza"
+  },
+  {
+    "path": "Bodega > Cerveza sin alcohol",
+    "level": 2,
+    "id": 166,
+    "name": "Cerveza sin alcohol"
+  },
+  {
+    "path": "Bodega > Licores",
+    "level": 2,
+    "id": 181,
+    "name": "Licores"
+  },
+  {
+    "path": "Bodega > Sidra y cava",
+    "level": 2,
+    "id": 174,
+    "name": "Sidra y cava"
+  },
+  {
+    "path": "Bodega > Tinto de verano y sangría",
+    "level": 2,
+    "id": 168,
+    "name": "Tinto de verano y sangría"
+  },
+  {
+    "path": "Bodega > Vino blanco",
+    "level": 2,
+    "id": 170,
+    "name": "Vino blanco"
+  },
+  {
+    "path": "Bodega > Vino lambrusco y espumoso",
+    "level": 2,
+    "id": 173,
+    "name": "Vino lambrusco y espumoso"
+  },
+  {
+    "path": "Bodega > Vino rosado",
+    "level": 2,
+    "id": 171,
+    "name": "Vino rosado"
+  },
+  {
+    "path": "Bodega > Vino tinto",
+    "level": 2,
+    "id": 169,
+    "name": "Vino tinto"
+  },
+  {
+    "path": "Cacao, café e infusiones",
+    "level": 1,
+    "id": 8,
+    "name": "Cacao, café e infusiones"
+  },
+  {
+    "path": "Cacao, café e infusiones > Cacao soluble y chocolate a la taza",
+    "level": 2,
+    "id": 86,
+    "name": "Cacao soluble y chocolate a la taza"
+  },
+  {
+    "path": "Cacao, café e infusiones > Café cápsula y monodosis",
+    "level": 2,
+    "id": 81,
+    "name": "Café cápsula y monodosis"
+  },
+  {
+    "path": "Cacao, café e infusiones > Café molido y en grano",
+    "level": 2,
+    "id": 83,
+    "name": "Café molido y en grano"
+  },
+  {
+    "path": "Cacao, café e infusiones > Café soluble y otras bebidas",
+    "level": 2,
+    "id": 84,
+    "name": "Café soluble y otras bebidas"
+  },
+  {
+    "path": "Cacao, café e infusiones > Té e infusiones",
+    "level": 2,
+    "id": 88,
+    "name": "Té e infusiones"
+  },
+  {
+    "path": "Carne",
+    "level": 1,
+    "id": 3,
+    "name": "Carne"
+  },
+  {
+    "path": "Carne > Arreglos",
+    "level": 2,
+    "id": 46,
+    "name": "Arreglos"
+  },
+  {
+    "path": "Carne > Aves y pollo",
+    "level": 2,
+    "id": 38,
+    "name": "Aves y pollo"
+  },
+  {
+    "path": "Carne > Carne congelada",
+    "level": 2,
+    "id": 47,
+    "name": "Carne congelada"
+  },
+  {
+    "path": "Carne > Cerdo",
+    "level": 2,
+    "id": 37,
+    "name": "Cerdo"
+  },
+  {
+    "path": "Carne > Conejo y cordero",
+    "level": 2,
+    "id": 42,
+    "name": "Conejo y cordero"
+  },
+  {
+    "path": "Carne > Embutido",
+    "level": 2,
+    "id": 43,
+    "name": "Embutido"
+  },
+  {
+    "path": "Carne > Hamburguesas y picadas",
+    "level": 2,
+    "id": 44,
+    "name": "Hamburguesas y picadas"
+  },
+  {
+    "path": "Carne > Vacuno",
+    "level": 2,
+    "id": 40,
+    "name": "Vacuno"
+  },
+  {
+    "path": "Carne > Empanados y elaborados",
+    "level": 2,
+    "id": 45,
+    "name": "Empanados y elaborados"
+  },
+  {
+    "path": "Cereales y galletas",
+    "level": 1,
+    "id": 7,
+    "name": "Cereales y galletas"
+  },
+  {
+    "path": "Cereales y galletas > Cereales",
+    "level": 2,
+    "id": 78,
+    "name": "Cereales"
+  },
+  {
+    "path": "Cereales y galletas > Galletas",
+    "level": 2,
+    "id": 80,
+    "name": "Galletas"
+  },
+  {
+    "path": "Cereales y galletas > Tortitas",
+    "level": 2,
+    "id": 79,
+    "name": "Tortitas"
+  },
+  {
+    "path": "Charcutería y quesos",
+    "level": 1,
+    "id": 4,
+    "name": "Charcutería y quesos"
+  },
+  {
+    "path": "Charcutería y quesos > Aves y jamón cocido",
+    "level": 2,
+    "id": 48,
+    "name": "Aves y jamón cocido"
+  },
+  {
+    "path": "Charcutería y quesos > Bacón y salchichas",
+    "level": 2,
+    "id": 52,
+    "name": "Bacón y salchichas"
+  },
+  {
+    "path": "Charcutería y quesos > Chopped y mortadela",
+    "level": 2,
+    "id": 49,
+    "name": "Chopped y mortadela"
+  },
+  {
+    "path": "Charcutería y quesos > Embutido curado",
+    "level": 2,
+    "id": 51,
+    "name": "Embutido curado"
+  },
+  {
+    "path": "Charcutería y quesos > Jamón serrano",
+    "level": 2,
+    "id": 50,
+    "name": "Jamón serrano"
+  },
+  {
+    "path": "Charcutería y quesos > Paté y sobrasada",
+    "level": 2,
+    "id": 58,
+    "name": "Paté y sobrasada"
+  },
+  {
+    "path": "Charcutería y quesos > Queso curado, semicurado y tierno",
+    "level": 2,
+    "id": 54,
+    "name": "Queso curado, semicurado y tierno"
+  },
+  {
+    "path": "Charcutería y quesos > Queso lonchas, rallado y en porciones",
+    "level": 2,
+    "id": 56,
+    "name": "Queso lonchas, rallado y en porciones"
+  },
+  {
+    "path": "Charcutería y quesos > Queso untable y fresco",
+    "level": 2,
+    "id": 53,
+    "name": "Queso untable y fresco"
+  },
+  {
+    "path": "Congelados",
+    "level": 1,
+    "id": 17,
+    "name": "Congelados"
+  },
+  {
+    "path": "Congelados > Arroz y pasta",
+    "level": 2,
+    "id": 147,
+    "name": "Arroz y pasta"
+  },
+  {
+    "path": "Congelados > Carne",
+    "level": 2,
+    "id": 148,
+    "name": "Carne"
+  },
+  {
+    "path": "Congelados > Helados",
+    "level": 2,
+    "id": 154,
+    "name": "Helados"
+  },
+  {
+    "path": "Congelados > Hielo",
+    "level": 2,
+    "id": 155,
+    "name": "Hielo"
+  },
+  {
+    "path": "Congelados > Marisco",
+    "level": 2,
+    "id": 150,
+    "name": "Marisco"
+  },
+  {
+    "path": "Congelados > Pescado",
+    "level": 2,
+    "id": 149,
+    "name": "Pescado"
+  },
+  {
+    "path": "Congelados > Pizzas",
+    "level": 2,
+    "id": 151,
+    "name": "Pizzas"
+  },
+  {
+    "path": "Congelados > Rebozados",
+    "level": 2,
+    "id": 884,
+    "name": "Rebozados"
+  },
+  {
+    "path": "Congelados > Tartas y churros",
+    "level": 2,
+    "id": 152,
+    "name": "Tartas y churros"
+  },
+  {
+    "path": "Congelados > Verdura",
+    "level": 2,
+    "id": 145,
+    "name": "Verdura"
+  },
+  {
+    "path": "Conservas, caldos y cremas",
+    "level": 1,
+    "id": 14,
+    "name": "Conservas, caldos y cremas"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Atún y otras conservas de pescado",
+    "level": 2,
+    "id": 122,
+    "name": "Atún y otras conservas de pescado"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Berberechos y mejillones",
+    "level": 2,
+    "id": 123,
+    "name": "Berberechos y mejillones"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Conservas de verdura y frutas",
+    "level": 2,
+    "id": 127,
+    "name": "Conservas de verdura y frutas"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Gazpacho y cremas",
+    "level": 2,
+    "id": 130,
+    "name": "Gazpacho y cremas"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Sopa y caldo",
+    "level": 2,
+    "id": 129,
+    "name": "Sopa y caldo"
+  },
+  {
+    "path": "Conservas, caldos y cremas > Tomate",
+    "level": 2,
+    "id": 126,
+    "name": "Tomate"
+  },
+  {
+    "path": "Cuidado del cabello",
+    "level": 1,
+    "id": 21,
+    "name": "Cuidado del cabello"
+  },
+  {
+    "path": "Cuidado del cabello > Acondicionador y mascarilla",
+    "level": 2,
+    "id": 201,
+    "name": "Acondicionador y mascarilla"
+  },
+  {
+    "path": "Cuidado del cabello > Champú",
+    "level": 2,
+    "id": 199,
+    "name": "Champú"
+  },
+  {
+    "path": "Cuidado del cabello > Coloración cabello",
+    "level": 2,
+    "id": 203,
+    "name": "Coloración cabello"
+  },
+  {
+    "path": "Cuidado del cabello > Fijación cabello",
+    "level": 2,
+    "id": 202,
+    "name": "Fijación cabello"
+  },
+  {
+    "path": "Cuidado facial y corporal",
+    "level": 1,
+    "id": 20,
+    "name": "Cuidado facial y corporal"
+  },
+  {
+    "path": "Cuidado facial y corporal > Afeitado y cuidado para hombre",
+    "level": 2,
+    "id": 192,
+    "name": "Afeitado y cuidado para hombre"
+  },
+  {
+    "path": "Cuidado facial y corporal > Cuidado corporal",
+    "level": 2,
+    "id": 189,
+    "name": "Cuidado corporal"
+  },
+  {
+    "path": "Cuidado facial y corporal > Cuidado e higiene facial",
+    "level": 2,
+    "id": 185,
+    "name": "Cuidado e higiene facial"
+  },
+  {
+    "path": "Cuidado facial y corporal > Depilación",
+    "level": 2,
+    "id": 191,
+    "name": "Depilación"
+  },
+  {
+    "path": "Cuidado facial y corporal > Desodorante",
+    "level": 2,
+    "id": 188,
+    "name": "Desodorante"
+  },
+  {
+    "path": "Cuidado facial y corporal > Gel y jabón de manos",
+    "level": 2,
+    "id": 187,
+    "name": "Gel y jabón de manos"
+  },
+  {
+    "path": "Cuidado facial y corporal > Higiene bucal",
+    "level": 2,
+    "id": 186,
+    "name": "Higiene bucal"
+  },
+  {
+    "path": "Cuidado facial y corporal > Higiene íntima",
+    "level": 2,
+    "id": 190,
+    "name": "Higiene íntima"
+  },
+  {
+    "path": "Cuidado facial y corporal > Manicura y pedicura",
+    "level": 2,
+    "id": 194,
+    "name": "Manicura y pedicura"
+  },
+  {
+    "path": "Cuidado facial y corporal > Perfume y colonia",
+    "level": 2,
+    "id": 196,
+    "name": "Perfume y colonia"
+  },
+  {
+    "path": "Cuidado facial y corporal > Protector solar y aftersun",
+    "level": 2,
+    "id": 198,
+    "name": "Protector solar y aftersun"
+  },
+  {
+    "path": "Fitoterapia y parafarmacia",
+    "level": 1,
+    "id": 23,
+    "name": "Fitoterapia y parafarmacia"
+  },
+  {
+    "path": "Fitoterapia y parafarmacia > Fitoterapia",
+    "level": 2,
+    "id": 213,
+    "name": "Fitoterapia"
+  },
+  {
+    "path": "Fitoterapia y parafarmacia > Parafarmacia",
+    "level": 2,
+    "id": 214,
+    "name": "Parafarmacia"
+  },
+  {
+    "path": "Fruta y verdura",
+    "level": 1,
+    "id": 1,
+    "name": "Fruta y verdura"
+  },
+  {
+    "path": "Fruta y verdura > Fruta",
+    "level": 2,
+    "id": 27,
+    "name": "Fruta"
+  },
+  {
+    "path": "Fruta y verdura > Lechuga y ensalada preparada",
+    "level": 2,
+    "id": 28,
+    "name": "Lechuga y ensalada preparada"
+  },
+  {
+    "path": "Fruta y verdura > Verdura",
+    "level": 2,
+    "id": 29,
+    "name": "Verdura"
+  },
+  {
+    "path": "Huevos, leche y mantequilla",
+    "level": 1,
+    "id": 6,
+    "name": "Huevos, leche y mantequilla"
+  },
+  {
+    "path": "Huevos, leche y mantequilla > Huevos",
+    "level": 2,
+    "id": 77,
+    "name": "Huevos"
+  },
+  {
+    "path": "Huevos, leche y mantequilla > Leche y bebidas vegetales",
+    "level": 2,
+    "id": 72,
+    "name": "Leche y bebidas vegetales"
+  },
+  {
+    "path": "Huevos, leche y mantequilla > Mantequilla y margarina",
+    "level": 2,
+    "id": 75,
+    "name": "Mantequilla y margarina"
+  },
+  {
+    "path": "Limpieza y hogar",
+    "level": 1,
+    "id": 26,
+    "name": "Limpieza y hogar"
+  },
+  {
+    "path": "Limpieza y hogar > Detergente y suavizante ropa",
+    "level": 2,
+    "id": 226,
+    "name": "Detergente y suavizante ropa"
+  },
+  {
+    "path": "Limpieza y hogar > Estropajo, bayeta y guantes",
+    "level": 2,
+    "id": 237,
+    "name": "Estropajo, bayeta y guantes"
+  },
+  {
+    "path": "Limpieza y hogar > Insecticida y ambientador",
+    "level": 2,
+    "id": 241,
+    "name": "Insecticida y ambientador"
+  },
+  {
+    "path": "Limpieza y hogar > Lejía y líquidos fuertes",
+    "level": 2,
+    "id": 234,
+    "name": "Lejía y líquidos fuertes"
+  },
+  {
+    "path": "Limpieza y hogar > Limpiacristales",
+    "level": 2,
+    "id": 235,
+    "name": "Limpiacristales"
+  },
+  {
+    "path": "Limpieza y hogar > Limpiahogar y friegasuelos",
+    "level": 2,
+    "id": 233,
+    "name": "Limpiahogar y friegasuelos"
+  },
+  {
+    "path": "Limpieza y hogar > Limpieza baño y WC",
+    "level": 2,
+    "id": 231,
+    "name": "Limpieza baño y WC"
+  },
+  {
+    "path": "Limpieza y hogar > Limpieza cocina",
+    "level": 2,
+    "id": 230,
+    "name": "Limpieza cocina"
+  },
+  {
+    "path": "Limpieza y hogar > Limpieza muebles y multiusos",
+    "level": 2,
+    "id": 232,
+    "name": "Limpieza muebles y multiusos"
+  },
+  {
+    "path": "Limpieza y hogar > Limpieza vajilla",
+    "level": 2,
+    "id": 229,
+    "name": "Limpieza vajilla"
+  },
+  {
+    "path": "Limpieza y hogar > Menaje y conservación de alimentos",
+    "level": 2,
+    "id": 243,
+    "name": "Menaje y conservación de alimentos"
+  },
+  {
+    "path": "Limpieza y hogar > Papel higiénico y celulosa",
+    "level": 2,
+    "id": 238,
+    "name": "Papel higiénico y celulosa"
+  },
+  {
+    "path": "Limpieza y hogar > Pilas y bolsas de basura",
+    "level": 2,
+    "id": 239,
+    "name": "Pilas y bolsas de basura"
+  },
+  {
+    "path": "Limpieza y hogar > Utensilios de limpieza y calzado",
+    "level": 2,
+    "id": 244,
+    "name": "Utensilios de limpieza y calzado"
+  },
+  {
+    "path": "Maquillaje",
+    "level": 1,
+    "id": 22,
+    "name": "Maquillaje"
+  },
+  {
+    "path": "Maquillaje > Bases de maquillaje y corrector",
+    "level": 2,
+    "id": 206,
+    "name": "Bases de maquillaje y corrector"
+  },
+  {
+    "path": "Maquillaje > Colorete y polvos",
+    "level": 2,
+    "id": 207,
+    "name": "Colorete y polvos"
+  },
+  {
+    "path": "Maquillaje > Labios",
+    "level": 2,
+    "id": 208,
+    "name": "Labios"
+  },
+  {
+    "path": "Maquillaje > Ojos",
+    "level": 2,
+    "id": 210,
+    "name": "Ojos"
+  },
+  {
+    "path": "Maquillaje > Pinceles y brochas",
+    "level": 2,
+    "id": 212,
+    "name": "Pinceles y brochas"
+  },
+  {
+    "path": "Marisco y pescado",
+    "level": 1,
+    "id": 2,
+    "name": "Marisco y pescado"
+  },
+  {
+    "path": "Marisco y pescado > Marisco",
+    "level": 2,
+    "id": 32,
+    "name": "Marisco"
+  },
+  {
+    "path": "Marisco y pescado > Pescado congelado",
+    "level": 2,
+    "id": 34,
+    "name": "Pescado congelado"
+  },
+  {
+    "path": "Marisco y pescado > Pescado fresco",
+    "level": 2,
+    "id": 31,
+    "name": "Pescado fresco"
+  },
+  {
+    "path": "Marisco y pescado > Salazones y ahumados",
+    "level": 2,
+    "id": 36,
+    "name": "Salazones y ahumados"
+  },
+  {
+    "path": "Mascotas",
+    "level": 1,
+    "id": 25,
+    "name": "Mascotas"
+  },
+  {
+    "path": "Mascotas > Gato",
+    "level": 2,
+    "id": 222,
+    "name": "Gato"
+  },
+  {
+    "path": "Mascotas > Perro",
+    "level": 2,
+    "id": 221,
+    "name": "Perro"
+  },
+  {
+    "path": "Mascotas > Otros",
+    "level": 2,
+    "id": 225,
+    "name": "Otros"
+  },
+  {
+    "path": "Panadería y pastelería",
+    "level": 1,
+    "id": 5,
+    "name": "Panadería y pastelería"
+  },
+  {
+    "path": "Panadería y pastelería > Bollería de horno",
+    "level": 2,
+    "id": 65,
+    "name": "Bollería de horno"
+  },
+  {
+    "path": "Panadería y pastelería > Bollería envasada",
+    "level": 2,
+    "id": 66,
+    "name": "Bollería envasada"
+  },
+  {
+    "path": "Panadería y pastelería > Harina y preparado repostería",
+    "level": 2,
+    "id": 69,
+    "name": "Harina y preparado repostería"
+  },
+  {
+    "path": "Panadería y pastelería > Pan de horno",
+    "level": 2,
+    "id": 59,
+    "name": "Pan de horno"
+  },
+  {
+    "path": "Panadería y pastelería > Pan de molde y otras especialidades",
+    "level": 2,
+    "id": 60,
+    "name": "Pan de molde y otras especialidades"
+  },
+  {
+    "path": "Panadería y pastelería > Pan tostado y rallado",
+    "level": 2,
+    "id": 62,
+    "name": "Pan tostado y rallado"
+  },
+  {
+    "path": "Panadería y pastelería > Picos, rosquilletas y picatostes",
+    "level": 2,
+    "id": 64,
+    "name": "Picos, rosquilletas y picatostes"
+  },
+  {
+    "path": "Panadería y pastelería > Tartas y pasteles",
+    "level": 2,
+    "id": 68,
+    "name": "Tartas y pasteles"
+  },
+  {
+    "path": "Panadería y pastelería > Velas y decoración",
+    "level": 2,
+    "id": 71,
+    "name": "Velas y decoración"
+  },
+  {
+    "path": "Pizzas y platos preparados",
+    "level": 1,
+    "id": 16,
+    "name": "Pizzas y platos preparados"
+  },
+  {
+    "path": "Pizzas y platos preparados > Listo para Comer",
+    "level": 2,
+    "id": 897,
+    "name": "Listo para Comer"
+  },
+  {
+    "path": "Pizzas y platos preparados > Pizzas",
+    "level": 2,
+    "id": 138,
+    "name": "Pizzas"
+  },
+  {
+    "path": "Pizzas y platos preparados > Platos preparados calientes",
+    "level": 2,
+    "id": 140,
+    "name": "Platos preparados calientes"
+  },
+  {
+    "path": "Pizzas y platos preparados > Platos preparados fríos",
+    "level": 2,
+    "id": 142,
+    "name": "Platos preparados fríos"
+  },
+  {
+    "path": "Postres y yogures",
+    "level": 1,
+    "id": 11,
+    "name": "Postres y yogures"
+  },
+  {
+    "path": "Postres y yogures > Bífidus",
+    "level": 2,
+    "id": 105,
+    "name": "Bífidus"
+  },
+  {
+    "path": "Postres y yogures > Flan y natillas",
+    "level": 2,
+    "id": 110,
+    "name": "Flan y natillas"
+  },
+  {
+    "path": "Postres y yogures > Gelatina y otros postres",
+    "level": 2,
+    "id": 111,
+    "name": "Gelatina y otros postres"
+  },
+  {
+    "path": "Postres y yogures > Postres de soja",
+    "level": 2,
+    "id": 106,
+    "name": "Postres de soja"
+  },
+  {
+    "path": "Postres y yogures > Yogures desnatados",
+    "level": 2,
+    "id": 103,
+    "name": "Yogures desnatados"
+  },
+  {
+    "path": "Postres y yogures > Yogures griegos",
+    "level": 2,
+    "id": 109,
+    "name": "Yogures griegos"
+  },
+  {
+    "path": "Postres y yogures > Yogures líquidos",
+    "level": 2,
+    "id": 108,
+    "name": "Yogures líquidos"
+  },
+  {
+    "path": "Postres y yogures > Yogures naturales y sabores",
+    "level": 2,
+    "id": 104,
+    "name": "Yogures naturales y sabores"
+  },
+  {
+    "path": "Postres y yogures > Yogures y postres infantiles",
+    "level": 2,
+    "id": 107,
+    "name": "Yogures y postres infantiles"
+  },
+  {
+    "path": "Zumos",
+    "level": 1,
+    "id": 10,
+    "name": "Zumos"
+  },
+  {
+    "path": "Zumos > Fruta variada",
+    "level": 2,
+    "id": 99,
+    "name": "Fruta variada"
+  },
+  {
+    "path": "Zumos > Melocotón y piña",
+    "level": 2,
+    "id": 100,
+    "name": "Melocotón y piña"
+  },
+  {
+    "path": "Zumos > Naranja",
+    "level": 2,
+    "id": 143,
+    "name": "Naranja"
+  },
+  {
+    "path": "Zumos > Tomate y otros sabores",
+    "level": 2,
+    "id": 98,
+    "name": "Tomate y otros sabores"
+  }
+]

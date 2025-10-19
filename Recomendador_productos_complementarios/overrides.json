@@ -1,0 +1,216 @@
+{
+  "Macarrones, pajaritas y hélices": {
+    "añadir_categorias": ["Carne fresca", "Otras salsas", "Queso lonchas, rallado y en porciones", "Caldos y sopas", "Embutido curado"]
+  },
+  "Spaghetti y tallarines": {
+    "añadir_categorias": ["Otras salsas", "Queso lonchas, rallado y en porciones", "Pescado", "Marisco"]
+  },
+  "Sopa": {
+    "añadir_categorias": ["Sopa y caldo", "Carne fresca", "Huevos"]
+  },
+  "Arroz": {
+    "añadir_categorias": ["Marisco", "Aves y pollo", "Verdura", "Especias"]
+  },
+  "Lentejas": {
+    "añadir_categorias": ["Chorizo, salchichón y lomo", "Carne fresca", "Hortalizas y patatas"]
+  },
+  "Tortitas": {
+    "añadir_categorias": ["Mermelada y miel", "Chocolate", "Fruta variada", "Nata"]
+  },
+  "Base de pizza": {
+    "añadir_categorias": ["Queso lonchas, rallado y en porciones", "Embutido", "Conservas de verdura y frutas", "Otras salsas"],
+    "no_recomendar_categorias": ["Bollería", "Pescado fresco"]
+  },
+  "Masa de hojaldre y brisa": {
+    "añadir_categorias": ["Queso untable y fresco", "Fruta variada", "Chocolate", "Mermelada y miel"]
+  },
+  "Lasagna y canelones": {
+    "añadir_categorias": ["Bechamel y caldos", "Carne congelada", "Queso lonchas, rallado y en porciones"]
+  },
+  "Refresco de cola": {
+    "añadir_categorias": ["Patatas fritas y snacks", "Licores", "Hielo", "Cerveza sin alcohol"],
+    "no_recomendar_categorias": ["Refresco de naranja y de limón", "Zumos"]
+  },
+  "Tónica": {
+    "añadir_categorias": ["Ginebra, ron y otros licores", "Hielo", "Limón"],
+    "no_recomendar_categorias": ["Isotónico y energético", "Cerveza"]
+  },
+  "Agua con gas": {
+    "añadir_categorias": ["Limón", "Menta", "Ginebra, ron y otros licores", "Tónica y bitter"],
+    "no_recomendar_categorias": ["Agua"]
+  },
+  "Té": {
+    "añadir_categorias": ["Patatas fritas y snacks", "Chocolate", "Infusiones y té"],
+    "no_recomendar_categorias": ["Refresco de cola", "Licores"]
+  },
+  "Isotónico": {
+    "añadir_categorias": ["Fruta variada", "Barritas de cereales", "Agua"],
+    "no_recomendar_categorias": ["Licores", "Cerveza"]
+  },
+  "Yogures naturales": {
+    "añadir_categorias": ["Miel", "Cereales", "Fruta variada"],
+    "no_recomendar_categorias": ["Yogures de sabores"]
+  },
+  "Queso rallado": {
+    "añadir_categorias": ["Pasta y fideos", "Salsas orientales", "Tomate"]
+  },
+  "Queso untable": {
+    "añadir_categorias": ["Pan de molde y otras especialidades", "Mermelada y miel", "Fruta variada"]
+  },
+  "Detergente lavadora": {
+    "añadir_categorias": ["Suavizante", "Estropajo, bayeta y guantes", "Lejía y líquidos fuertes"],
+    "no_recomendar_categorias": ["Detergente lavavajillas"]
+  },
+  "Limpia cristales": {
+    "añadir_categorias": ["Estropajo, bayeta y guantes", "Limpieza muebles y multiusos", "Papel de cocina"]
+  },
+  "Bacón": {
+    "añadir_categorias": ["Huevos", "Queso lonchas, rallado y en porciones", "Pasta y fideos", "Pan de molde y otras especialidades"],
+    "no_recomendar_categorias": ["Pescado fresco", "Verdura"]
+  },
+  "Paté": {
+    "añadir_categorias": ["Pan de horno", "Pan tostado y rallado", "Vino tinto", "Licores"],
+    "no_recomendar_categorias": ["Dulces", "Fruta"]
+  },
+  "Jamón serrano": {
+    "añadir_categorias": ["Vino tinto", "Queso curado, semicurado y tierno", "Picos, rosquilletas y picatostes", "Aceitunas y encurtidos"],
+    "no_recomendar_categorias": ["Huevos", "Leche y bebidas vegetales"]
+  },
+  "Chorizo": {
+    "añadir_categorias": ["Legumbres", "Pan de horno", "Vino tinto", "Huevos"],
+    "no_recomendar_categorias": ["Dulces", "Fruta"]
+  },
+  "Salchichón": {
+    "añadir_categorias": ["Vino tinto", "Queso curado, semicurado y tierno", "Pan de molde y otras especialidades", "Aceitunas y encurtidos"]
+  },
+  "Queso lonchas": {
+    "añadir_categorias": ["Pan de molde y otras especialidades", "Aves y jamón cocido", "Mantequilla y margarina", "Mayonesa, ketchup y mostaza", "Tomate"],
+    "no_recomendar_categorias": ["Vino tinto", "Licores", "Marisco"]
+  },
+  "Queso curado": {
+    "añadir_categorias": ["Vino tinto", "Embutido curado", "Frutos secos y fruta desecada", "Picos, rosquilletas y picatostes", "Mermelada y miel"],
+    "no_recomendar_categorias": ["Pasta y fideos", "Sopa y caldo", "Leche y bebidas vegetales"]
+  },
+  "Yogur natural": {
+    "añadir_categorias": ["Cereales", "Fruta variada", "Mermelada y miel", "Frutos secos y fruta desecada", "Chocolate"],
+    "no_recomendar_categorias": ["Yogures de sabores", "Carne fresca", "Vino tinto"]
+  },
+  "Barra de pan": {
+    "añadir_categorias": ["Aceite, vinagre y sal", "Tomate", "Embutido curado", "Queso curado, semicurado y tierno", "Cerveza"],
+    "no_recomendar_categorias": ["Mermelada y miel", "Chocolate", "Cereales"]
+  },
+  "Pan de molde": {
+    "añadir_categorias": ["Aves y jamón cocido", "Queso lonchas, rallado y en porciones", "Mantequilla y margarina", "Mermelada y miel", "Café molido y en grano"],
+    "no_recomendar_categorias": ["Carne fresca", "Pescado fresco", "Legumbres"]
+  },
+  "Pan tostado": {
+    "añadir_categorias": ["Paté y sobrasada", "Salazones y ahumados", "Mermelada y miel", "Queso untable y fresco", "Aceite, vinagre y sal"],
+    "no_recomendar_categorias": ["Arroz", "Pasta y fideos"]
+  },
+  "Salsas orientales": {
+    "añadir_categorias": ["Arroz", "Pasta y fideos", "Verdura", "Pescado", "Marisco"],
+    "no_recomendar_categorias": ["Embutido curado", "Bollería"]
+  },
+  "Salsas para pasta": {
+    "añadir_categorias": ["Pasta y fideos", "Queso lonchas, rallado y en porciones", "Carne fresca", "Pan de horno"],
+    "no_recomendar_categorias": ["Arroz", "Patatas fritas y snacks"]
+  },
+  "Mayonesa, ketchup y mostaza": {
+    "añadir_categorias": ["Patatas fritas y snacks", "Bacón y salchichas", "Aves y jamón cocido", "Pan de horno"],
+    "no_recomendar_categorias": ["Mermelada y miel", "Vino tinto"]
+  },
+  "Aceite de oliva": {
+    "añadir_categorias": ["Pan de horno", "Tomate", "Aceitunas y encurtidos", "Verdura", "Especias"],
+    "no_recomendar_categorias": ["Postres de soja", "Chocolate"]
+  },
+  "Atún": {
+    "añadir_categorias": ["Huevo", "Lechuga y ensalada preparada", "Mayonesa, ketchup y mostaza", "Aceitunas y encurtidos", "Pan de molde y otras especialidades"],
+    "no_recomendar_categorias": ["Carne fresca", "Embutido curado"]
+  },
+  "Berberechos y mejillones": {
+    "añadir_categorias": ["Cerveza", "Vino blanco", "Aceitunas y encurtidos", "Patatas fritas y snacks"],
+    "no_recomendar_categorias": ["Pasta y fideos", "Leche y bebidas vegetales"]
+  },
+  "Aguacate": {
+    "añadir_categorias": ["Pan de horno", "Pan tostado y rallado", "Aceite, vinagre y sal", "Lechuga y ensalada preparada", "Tomate"],
+    "no_recomendar_categorias": ["Mermelada y miel", "Chocolate", "Galletas"]
+  },
+  "Limón": {
+    "sustituir_base": ["Pescado fresco", "Lechuga y ensalada preparada", "Tónica y bitter", "Agua"]
+  },
+  "Cebolla": {
+    "añadir_categorias": ["Aceite, vinagre y sal", "Carne fresca", "Arroz", "Legumbres", "Especias"],
+    "no_recomendar_categorias": ["Mermelada y miel", "Yogures naturales y sabores"]
+  },
+  "Lechuga": {
+    "añadir_categorias": ["Atún y otras conservas de pescado", "Huevo", "Aceite, vinagre y sal", "Salsas para ensalada"],
+    "no_recomendar_categorias": ["Pasta y fideos", "Pan de molde y otras especialidades"]
+  },
+  "Pimienta": {
+    "añadir_categorias": ["Carne fresca", "Pescado fresco", "Aceite, vinagre y sal", "Otras salsas"],
+    "no_recomendar_categorias": ["Cereales", "Chocolate"]
+  },
+  "Canela": {
+    "añadir_categorias": ["Leche y bebidas vegetales", "Azúcar y edulcorante", "Harina y preparado repostería", "Fruta variada"],
+    "no_recomendar_categorias": ["Carne fresca", "Legumbres"]
+  },
+  "Naranja de mesa": {
+    "sustituir_base": ["Leche y bebidas vegetales", "Yogures naturales y sabores", "Azúcar y edulcorante", "Agua"]
+  },
+  "Lima": {
+    "sustituir_base": ["Refresco de cola", "Tónica y bitter", "Licores", "Hielo"]
+  },
+  "Fruta tropical": {
+    "no_recomendar_categorias": ["Mermelada y miel", "Queso untable y fresco"],
+    "añadir_categorias": ["Postres de soja", "Bífidus", "Agua"]
+  },
+  "Pomelo": {
+    "sustituir_base": ["Leche y bebidas vegetales", "Yogures naturales y sabores", "Azúcar y edulcorante", "Agua"]
+  },
+  "Plátano y uva": {
+    "no_recomendar_categorias": ["Mermelada y miel", "Queso untable y fresco"],
+    "añadir_categorias": ["Postres de soja", "Chocolate", "Cacao soluble y chocolate a la taza"]
+  },
+  "Manzana y pera": {
+    "no_recomendar_categorias": ["Mermelada y miel", "Queso untable y fresco"]
+  },
+  "Melón y sandía": {
+    "no_recomendar_categorias": ["Mermelada y miel", "Queso untable y fresco"]
+  },
+  "Plátano de Canarias IGP": {
+    "sustituir_base": ["Leche y bebidas vegetales", "Yogures naturales y sabores", "Cereales", "Chocolate"]
+  },
+  "Banana": {
+    "sustituir_base": ["Leche y bebidas vegetales", "Yogures naturales y sabores", "Cereales", "Chocolate"]
+  },
+  "Plátano macho": {
+    "sustituir_base": ["Harina y preparado de repostería", "Huevo", "Aceite de oliva", "Mantequilla y margarina"]
+  },
+  "Uva blanca sin semillas": {
+    "sustituir_base": ["Queso untable y fresco", "Vino tinto", "Vino blanco", "Agua"]
+  },
+  "Uva roja sin semillas": {
+    "sustituir_base": ["Queso untable y fresco", "Vino tinto", "Vino blanco", "Agua"]
+  },
+  "Manzana Golden": {
+    "sustituir_base": ["Yogures naturales y sabores", "Cereales", "Mermelada y miel", "Harina y preparado de repostería"]
+  },
+  "Pera Conferencia": {
+    "sustituir_base": ["Yogures naturales y sabores", "Cereales", "Mermelada y miel", "Queso lonchas, rallado y en porciones"]
+  },
+  "Frambuesas": {
+    "sustituir_base": ["Yogures naturales y sabores", "Azúcar y edulcorante", "Chocolate", "Smoothie"]
+  },
+  "Arándanos": {
+    "sustituir_base": ["Yogures naturales y sabores", "Azúcar y edulcorante", "Chocolate", "Smoothie"]
+  },
+  "Paraguayo": {
+    "sustituir_base": ["Yogures naturales y sabores", "Agua", "Leche y bebidas vegetales", "Azúcar y edulcorante"]
+  },
+  "1/4 Sandía baja en semillas": {
+    "sustituir_base": ["Agua", "Refresco de té y sin gas", "Cerveza sin alcohol"]
+  },
+  "Melón piel de sapo": {
+    "sustituir_base": ["Jamón curado", "Agua", "Refresco de té y sin gas", "Cerveza sin alcohol"]
+  }
+}
