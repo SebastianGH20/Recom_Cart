@@ -1,41 +1,46 @@
+🛒 Sistema de Carrito de Compra Inteligente (TFM)
+🎯 Introducción y Propósito del Proyecto
+Este proyecto es la implementación de un Carrito de Compra Inteligente desarrollado en Python y Flask (Web Service Gateway Interface, WSGI), simulando la capa transaccional y de recomendación de un e-commerce real.
 
-# Recomendador por fases — Windows (PowerShell)
+El objetivo principal es optimizar el ticket promedio y la satisfacción del cliente a través de un Sistema de Recomendación Híbrido Modular que opera en tiempo real al interactuar con el carrito.
 
-## 0) Crear y activar entorno virtual (PowerShell)
-```powershell
-python -m venv .venv
-# ACTIVAR (PowerShell):
-.\.venv\Scripts\Activate.ps1
-# Si ves un error de permisos, ejecuta una vez:
-# Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
-# y vuelve a activar:
-# .\.venv\Scripts\Activate.ps1
-```
+🧠 Arquitectura Modular del Sistema de Recomendación
+El sistema utiliza cuatro modelos de recomendación independientes y especializados, orquestados por el backend de Flask (app.py), garantizando una baja latencia y alta mantenibilidad.
 
-> En **CMD** (no PowerShell): `.venv\Scripts\activate.bat`  
-> En **Git Bash**: `source .venv/Scripts/activate`
+1. 🍽️ Recomendaciones Complementarias (Reglas y Recetas)
+(productos_complementarios.py)
 
-## 1) Instalar dependencias
-```powershell
-python -m pip install -r requirements.txt
-```
+Lógica Central: Utiliza un motor de reglas basado en JSON (base_rules_v3.json, overrides.json) para mapear productos a "Recetas N2" (ej. "Ensalada de Pasta").
 
-## 2) Colocar CSV junto a los scripts
-- `customer_shopping_data.csv`
-- `Groceries_dataset.csv` (opcional)
-- `mercadona_dataset_final.csv`
+Mecanismo: El modelo extrae los slots de categorías N3 requeridas por la receta seleccionada.
 
-## 3) Ejecutar las fases
-```powershell
-python phase_01_build_signals.py
-python phase_02_crosswalk.py
-python phase_03_sku_pickers.py
-python phase_04_recommend.py --customer_id 123 --cart "Cacao, Leche" --policy value
-```
+Priorización: Los candidatos son priorizados mediante un score de relevancia (relevancia_score) configurable por reglas de negocio.
 
-## 4) Tests rápidos (opcional)
-```powershell
-python -m pytest -q
-```
+Transparencia: Muestra al cliente el nombre de la receta seleccionada para justificar la sugerencia de ingredientes.
 
-Los resultados de cada fase se guardan en la carpeta `out/`.
+2. 🔄 Recomendaciones de Alternativas y Similares (Contenido)
+(productos_similares.py)
+
+Lógica Central: Combina la similitud textual y métricas de precio.
+
+Similitud: Calcula la similitud entre productos (en la misma categoría N3) usando el algoritmo TF-IDF (sobre n-grams de caracteres) aplicado al nombre del producto.
+
+Alternativas: Identifica opciones de "Alternativa Barata" (menor precio_por) y "Alternativa Premium" (mayor precio_por o marca designada) dentro de la familia N2.
+
+3. 📉 Productos en Oferta (Integración API Externa)
+(productos_en_oferta.py)
+
+Lógica Central: Demuestra la capacidad de integrar datos en tiempo real de fuentes externas.
+
+Mecanismo: Realiza una llamada HTTP directa a la API de price-drops del e-commerce para obtener ofertas activas.
+
+Rotación: Implementa un sistema de rotación de ofertas (obtener_rotacion_ofertas) para mostrar un subconjunto de ofertas en cada visualización, maximizando la visibilidad de la promoción.
+
+4. 📆 Recomendaciones de Reposición (Frecuencia Temporal)
+(replenish_model.py)
+
+Lógica Central: Modelo predictivo basado en la frecuencia de compra.
+
+Mecanismo: Procesa un historial transaccional para calcular la Inter-Purchase Days (IP_Dias) promedio por producto y cliente.
+
+Predicción: Sugiere productos cuya última compra, sumada a su IP_Dias, es anterior o muy cercana a la fecha actual.
