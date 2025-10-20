@@ -104,7 +104,7 @@ El catálogo base (`mercadona_final.csv`) se construyó mediante un pipeline de 
 </ul>
 
 <br>
-<p align="center"><strong>¡Éxito con la defensa de tu TFM!</strong> 🎉</p>
+<p align="center"><strong>¡Con un sistema Online sólido la idea puede escalar a un formato fisico en tiendas!</strong> 🎉</p>
 
 
 ## 🚀 Instalación y Ejecución Local
