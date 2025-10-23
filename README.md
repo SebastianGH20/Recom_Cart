@@ -82,6 +82,15 @@ El catálogo base (`mercadona_final.csv`) se construyó mediante un pipeline de 
 <p>
     <b>Start Command:</b> <code>web: gunicorn app:app</code>
 </p>
+<p>
+    Solo hay historial de un Usuario por eso solo funciona con el usuario C952
+</p>
+<p>
+    **Usuario:** <code>C952</code>
+</p>
+<p>
+    **Contraseña:** <code>1234</code>
+</p>
 
 <hr>
 
