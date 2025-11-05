@@ -23,6 +23,8 @@ Este proyecto es la implementación de un **Carrito de Compra Inteligente** desa
 
 El objetivo principal es **optimizar el ticket promedio y la satisfacción del cliente** a través de un **Sistema de Recomendación Híbrido Modular** que opera en **tiempo real** al interactuar con el carrito.
 
+"Este proyecto es un Trabajo de Fin de Máster (TFM) de carácter estrictamente académico y educativo. Todos los datos, categorías, precios e imágenes fueron recopilados de fuentes públicas y utilizados únicamente para simular un entorno de producción de e-commerce. El proyecto no tiene afiliación oficial con ninguna empresa de retail mencionada."
+
 ---
 
 ## 🧠 Arquitectura Modular del Sistema de Recomendación
